@@ -31,7 +31,7 @@
 								"fonts": [
 									{
 										"family": "PressStart2P",
-										"src": "assets/resources/fonts/PressStart2P.ttf",
+										"src": "assets/content/resources/fonts/PressStart2P.ttf",
 										"weight": "400"
 									}
 								],
@@ -221,7 +221,7 @@
 												0.32778
 											],
 											"maps": {
-												"base": "assets/resources/sprites/backgrounds.png"
+												"base": "assets/content/resources/sprites/backgrounds.png"
 											}
 										}
 									}
@@ -288,7 +288,7 @@
 												0.32778
 											],
 											"maps": {
-												"base": "assets/resources/sprites/backgrounds.png"
+												"base": "assets/content/resources/sprites/backgrounds.png"
 											}
 										}
 									}
@@ -355,7 +355,7 @@
 												0.32778
 											],
 											"maps": {
-												"base": "assets/resources/sprites/backgrounds.png"
+												"base": "assets/content/resources/sprites/backgrounds.png"
 											}
 										}
 									}
@@ -422,7 +422,7 @@
 												0.32778
 											],
 											"maps": {
-												"base": "assets/resources/sprites/backgrounds.png"
+												"base": "assets/content/resources/sprites/backgrounds.png"
 											}
 										}
 									}
@@ -489,7 +489,7 @@
 												0.32778
 											],
 											"maps": {
-												"base": "assets/resources/sprites/backgrounds.png"
+												"base": "assets/content/resources/sprites/backgrounds.png"
 											}
 										}
 									}
@@ -556,7 +556,7 @@
 												0.32778
 											],
 											"maps": {
-												"base": "assets/resources/sprites/backgrounds.png"
+												"base": "assets/content/resources/sprites/backgrounds.png"
 											}
 										}
 									}
@@ -623,7 +623,7 @@
 												0.32778
 											],
 											"maps": {
-												"base": "assets/resources/sprites/backgrounds.png"
+												"base": "assets/content/resources/sprites/backgrounds.png"
 											}
 										}
 									}
@@ -690,7 +690,7 @@
 												0.32778
 											],
 											"maps": {
-												"base": "assets/resources/sprites/backgrounds.png"
+												"base": "assets/content/resources/sprites/backgrounds.png"
 											}
 										}
 									}
@@ -825,7 +825,7 @@
 												0.32778
 											],
 											"maps": {
-												"base": "assets/resources/sprites/backgrounds.png"
+												"base": "assets/content/resources/sprites/backgrounds.png"
 											}
 										}
 									}
@@ -892,7 +892,7 @@
 												0.32778
 											],
 											"maps": {
-												"base": "assets/resources/sprites/backgrounds.png"
+												"base": "assets/content/resources/sprites/backgrounds.png"
 											}
 										}
 									}
@@ -959,7 +959,7 @@
 												0.32778
 											],
 											"maps": {
-												"base": "assets/resources/sprites/backgrounds.png"
+												"base": "assets/content/resources/sprites/backgrounds.png"
 											}
 										}
 									}
@@ -1026,7 +1026,7 @@
 												0.32778
 											],
 											"maps": {
-												"base": "assets/resources/sprites/backgrounds.png"
+												"base": "assets/content/resources/sprites/backgrounds.png"
 											}
 										}
 									}
@@ -1093,7 +1093,7 @@
 												0.32778
 											],
 											"maps": {
-												"base": "assets/resources/sprites/backgrounds.png"
+												"base": "assets/content/resources/sprites/backgrounds.png"
 											}
 										}
 									}
@@ -1160,7 +1160,7 @@
 												0.32778
 											],
 											"maps": {
-												"base": "assets/resources/sprites/backgrounds.png"
+												"base": "assets/content/resources/sprites/backgrounds.png"
 											}
 										}
 									}
@@ -1227,7 +1227,7 @@
 												0.32778
 											],
 											"maps": {
-												"base": "assets/resources/sprites/backgrounds.png"
+												"base": "assets/content/resources/sprites/backgrounds.png"
 											}
 										}
 									}
@@ -1294,7 +1294,7 @@
 												0.32778
 											],
 											"maps": {
-												"base": "assets/resources/sprites/backgrounds.png"
+												"base": "assets/content/resources/sprites/backgrounds.png"
 											}
 										}
 									}
@@ -1425,7 +1425,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -1492,7 +1492,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -1559,7 +1559,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -1626,7 +1626,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -1693,7 +1693,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -1760,7 +1760,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -1827,7 +1827,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -1894,7 +1894,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -1961,7 +1961,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -2028,7 +2028,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -2095,7 +2095,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -2162,7 +2162,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -2229,7 +2229,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -2296,7 +2296,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -2363,7 +2363,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -2430,7 +2430,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -2497,7 +2497,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -2564,7 +2564,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -2631,7 +2631,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -2698,7 +2698,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -2765,7 +2765,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -2832,7 +2832,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -2899,7 +2899,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -2966,7 +2966,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -3033,7 +3033,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -3100,7 +3100,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -3167,7 +3167,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -3234,7 +3234,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -3301,7 +3301,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -3368,7 +3368,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -3435,7 +3435,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -3502,7 +3502,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -3569,7 +3569,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -3636,7 +3636,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -3703,7 +3703,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -3770,7 +3770,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -3837,7 +3837,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -3904,7 +3904,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -3971,7 +3971,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -4038,7 +4038,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -4113,7 +4113,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -4179,7 +4179,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -4245,7 +4245,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -4311,7 +4311,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -4377,7 +4377,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -4443,7 +4443,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -4509,7 +4509,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -4575,7 +4575,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -4641,7 +4641,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -4707,7 +4707,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -4773,7 +4773,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -4839,7 +4839,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -4905,7 +4905,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -4971,7 +4971,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -5037,7 +5037,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -5103,7 +5103,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -5169,7 +5169,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -5235,7 +5235,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -5301,7 +5301,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -5367,7 +5367,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -5433,7 +5433,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -5499,7 +5499,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -5565,7 +5565,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -5631,7 +5631,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -5697,7 +5697,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -5763,7 +5763,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -5829,7 +5829,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -5895,7 +5895,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -5961,7 +5961,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -6027,7 +6027,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -6093,7 +6093,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -6159,7 +6159,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -6225,7 +6225,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -6291,7 +6291,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -6357,7 +6357,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -6423,7 +6423,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -6489,7 +6489,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -6555,7 +6555,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -6621,7 +6621,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -6687,7 +6687,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -6753,7 +6753,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -6819,7 +6819,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -6885,7 +6885,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -6951,7 +6951,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -7017,7 +7017,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -7083,7 +7083,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -7149,7 +7149,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -7215,7 +7215,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -7281,7 +7281,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -7347,7 +7347,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -7413,7 +7413,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -7479,7 +7479,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -7545,7 +7545,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -7611,7 +7611,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -7677,7 +7677,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -7743,7 +7743,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -7809,7 +7809,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -7875,7 +7875,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -7941,7 +7941,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -8007,7 +8007,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -8073,7 +8073,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -8139,7 +8139,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -8205,7 +8205,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -8271,7 +8271,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -8337,7 +8337,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -8403,7 +8403,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -8469,7 +8469,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -8535,7 +8535,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -8601,7 +8601,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -8667,7 +8667,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -8733,7 +8733,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -8799,7 +8799,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -8865,7 +8865,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -8931,7 +8931,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -8997,7 +8997,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -9063,7 +9063,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -9129,7 +9129,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -9195,7 +9195,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -9283,7 +9283,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -9350,7 +9350,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -9417,7 +9417,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -9484,7 +9484,7 @@
 										0.10864
 									],
 									"maps": {
-										"base": "assets/resources/sprites/tiles.png"
+										"base": "assets/content/resources/sprites/tiles.png"
 									}
 								}
 							}
@@ -9551,7 +9551,7 @@
 										0.32778
 									],
 									"maps": {
-										"base": "assets/resources/sprites/characters.png"
+										"base": "assets/content/resources/sprites/characters.png"
 									}
 								}
 							}
@@ -10249,7 +10249,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/music_title.mp3"
+								"assets/content/resources/audio/music_title.mp3"
 							],
 							"properties": {
 								"tags": [
@@ -10275,7 +10275,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/music_overworld.mp3"
+								"assets/content/resources/audio/music_overworld.mp3"
 							],
 							"properties": {
 								"tags": [
@@ -10301,7 +10301,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/music_level1.mp3"
+								"assets/content/resources/audio/music_level1.mp3"
 							],
 							"properties": {
 								"tags": [
@@ -10327,7 +10327,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/music_level2.mp3"
+								"assets/content/resources/audio/music_level2.mp3"
 							],
 							"properties": {
 								"tags": [
@@ -10353,7 +10353,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/music_level3.mp3"
+								"assets/content/resources/audio/music_level3.mp3"
 							],
 							"properties": {
 								"tags": [
@@ -10379,7 +10379,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/music_boss.mp3"
+								"assets/content/resources/audio/music_boss.mp3"
 							],
 							"properties": {
 								"tags": [
@@ -10405,7 +10405,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/sfx_jump.wav"
+								"assets/content/resources/audio/sfx_jump.wav"
 							],
 							"properties": {
 								"tags": [
@@ -10431,7 +10431,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/sfx_coin.wav"
+								"assets/content/resources/audio/sfx_coin.wav"
 							],
 							"properties": {
 								"tags": [
@@ -10457,7 +10457,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/sfx_stomp.wav"
+								"assets/content/resources/audio/sfx_stomp.wav"
 							],
 							"properties": {
 								"tags": [
@@ -10483,7 +10483,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/sfx_bump.wav"
+								"assets/content/resources/audio/sfx_bump.wav"
 							],
 							"properties": {
 								"tags": [
@@ -10509,7 +10509,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/sfx_break.wav"
+								"assets/content/resources/audio/sfx_break.wav"
 							],
 							"properties": {
 								"tags": [
@@ -10535,7 +10535,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/sfx_powerup.wav"
+								"assets/content/resources/audio/sfx_powerup.wav"
 							],
 							"properties": {
 								"tags": [
@@ -10561,7 +10561,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/sfx_hurt.wav"
+								"assets/content/resources/audio/sfx_hurt.wav"
 							],
 							"properties": {
 								"tags": [
@@ -10587,7 +10587,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/sfx_die.wav"
+								"assets/content/resources/audio/sfx_die.wav"
 							],
 							"properties": {
 								"tags": [
@@ -10613,7 +10613,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/sfx_clear.wav"
+								"assets/content/resources/audio/sfx_clear.wav"
 							],
 							"properties": {
 								"tags": [
@@ -10639,7 +10639,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/sfx_flag.wav"
+								"assets/content/resources/audio/sfx_flag.wav"
 							],
 							"properties": {
 								"tags": [
@@ -10665,7 +10665,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/sfx_oneup.wav"
+								"assets/content/resources/audio/sfx_oneup.wav"
 							],
 							"properties": {
 								"tags": [
@@ -10691,7 +10691,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/sfx_bosshit.wav"
+								"assets/content/resources/audio/sfx_bosshit.wav"
 							],
 							"properties": {
 								"tags": [
@@ -10717,7 +10717,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/sfx_bossdie.wav"
+								"assets/content/resources/audio/sfx_bossdie.wav"
 							],
 							"properties": {
 								"tags": [
@@ -10743,7 +10743,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/sfx_bossroar.wav"
+								"assets/content/resources/audio/sfx_bossroar.wav"
 							],
 							"properties": {
 								"tags": [
@@ -10769,7 +10769,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/sfx_shoot.wav"
+								"assets/content/resources/audio/sfx_shoot.wav"
 							],
 							"properties": {
 								"tags": [
@@ -10795,7 +10795,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/sfx_select.wav"
+								"assets/content/resources/audio/sfx_select.wav"
 							],
 							"properties": {
 								"tags": [
@@ -10821,7 +10821,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/sfx_step.wav"
+								"assets/content/resources/audio/sfx_step.wav"
 							],
 							"properties": {
 								"tags": [
@@ -10847,7 +10847,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/sfx_spring.wav"
+								"assets/content/resources/audio/sfx_spring.wav"
 							],
 							"properties": {
 								"tags": [
@@ -10873,7 +10873,7 @@
 					"utilities": {
 						"clip": {
 							"source": [
-								"assets/resources/audio/sfx_gameover.wav"
+								"assets/content/resources/audio/sfx_gameover.wav"
 							],
 							"properties": {
 								"tags": [
@@ -10937,7 +10937,7 @@
 					}
 				},
 				"frame_data": {
-					"content": "// What the game is made of: the pictures (three sheets of equal squares), how terrain picks its tiles, and the levels.\r\n// Units are tiles: one tile (18 pixels of the sheet) is one unit of the world, x to the right and y up.\r\n\r\nconst SHEETS = {\r\n\tt: { file: 'assets/resources/sprites/tiles.png', w: 360, h: 162, p: 18, cols: 20 },\r\n\tc: { file: 'assets/resources/sprites/characters.png', w: 216, h: 72, p: 24, cols: 9 },\r\n\tb: { file: 'assets/resources/sprites/backgrounds.png', w: 192, h: 72, p: 24, cols: 8 }\r\n};\r\n// [u, v, width, height] of square i of a sheet, with the edges taken in by a fifth of a pixel so that nearest-neighbour sampling never reaches the next square\r\nconst regionOf = (sheet, i) => {\r\n\tconst S = SHEETS[sheet], col = i % S.cols, row = Math.floor(i / S.cols), e = 0.2;\r\n\treturn [+((col * S.p + e) / S.w).toFixed(5), +(1 - ((row + 1) * S.p - e) / S.h).toFixed(5), +((S.p - 2 * e) / S.w).toFixed(5), +((S.p - 2 * e) / S.h).toFixed(5)];\r\n};\r\nconst CELL = 24 / 18;   // a character's square, in tiles\r\n\r\n// ---- terrain: three kinds of top (grass, sand, snow) over one kind of earth. A tile is chosen by what is around it.\r\nconst TOPS = { G: [0, 20], S: [40, 60], N: [80, 100] };   // [a thin slab, the top of something tall], each four wide: single, left, middle, right\r\nconst isTerrain = c => c === 'G' || c === 'S' || c === 'N';\r\nconst SOLID = 'GSNB?MUXPh';        // what stops a body from every side\r\nconst HURTS = '^';                   // what hurts to touch\r\nconst DECOR = { c: 127, p: 126, m: 129, s: 125, f: 105, a: 85, k: 86, t: 124 };     // behind the player, touching nothing\r\nconst PLAIN = { B: 6, '?': 10, M: 10, U: 29, X: 26, '^': 68, w: 33, W: 53, P: 107, '|': 131, K: 86, k: 86 };\r\nconst cloudTile = (l, r) => (!l && !r) ? 156 : !l ? 153 : !r ? 155 : 154;\r\n\r\n// ---- a level is a grid of letters and a list of creatures\r\nconst mkLevel = (w, h, meta) => {\r\n\tconst g = [];\r\n\tfor (let y = 0; y < h; y++) g.push(new Array(w).fill(' '));\r\n\tconst L = { w, h, g, en: [], meta };\r\n\tL.set = (x, y, c) => { if (x >= 0 && x < w && y >= 0 && y < h) g[h - 1 - y][x] = c; };\r\n\tL.get = (x, y) => (x < 0 || x >= w || y < 0 || y >= h) ? ' ' : g[h - 1 - y][x];\r\n\tL.fill = (x0, x1, y0, y1, c) => { for (let y = y0; y <= y1; y++) for (let x = x0; x < x1; x++) L.set(x, y, c); };\r\n\tL.ground = (x0, x1, top, c = 'G') => L.fill(x0, x1, 0, top, c);\r\n\tL.water = (x0, x1, top = 1) => { L.fill(x0, x1, 0, top - 1, 'W'); L.fill(x0, x1, top, top, 'w'); };\r\n\tL.row = (x, y, s) => { for (let i = 0; i < s.length; i++) if (s[i] !== ' ') L.set(x + i, y, s[i]); };\r\n\tL.coins = (x, y, n, dx = 1, dy = 0) => { for (let i = 0; i < n; i++) L.set(x + i * dx, y + i * dy, '$'); };\r\n\tL.arc = (x, y, n, rise = 1.5) => { for (let i = 0; i < n; i++) L.set(x + i, Math.round(y + Math.sin(i / (n - 1) * Math.PI) * rise), '$'); };\r\n\tL.enemy = (t, x, y, o) => L.en.push(Object.assign({ t, x, y }, o || {}));\r\n\tL.flag = (x, y) => { for (let k = 0; k < 7; k++) L.set(x, y + k, k === 6 ? 'F' : '|'); };\r\n\tL.decor = (x, y, c) => L.set(x, y, c);\r\n\treturn L;\r\n};\r\n\r\n// ---- level one: the meadow\r\nconst level1 = () => {\r\n\tconst L = mkLevel(180, 17, { name: 'MEADOW RUN', theme: 0, music: 'level1', spawn: [2, 3.2], goal: 170 });\r\n\tL.ground(0, 32, 2); L.decor(6, 3, 's'); L.decor(9, 3, 'a'); L.decor(20, 3, 'm');\r\n\tL.coins(10, 4, 4); L.row(14, 6, 'B?B?B'); L.set(16, 6, 'M'); L.coins(15, 8, 3);\r\n\tL.enemy('slime', 24, 3);\r\n\tL.water(32, 36); L.arc(32, 4, 4, 2);\r\n\tL.ground(36, 50, 2); L.enemy('slime', 41, 3); L.enemy('slime', 45, 3); L.decor(48, 3, 'p');\r\n\tL.ground(50, 56, 4); L.ground(56, 62, 6); L.coins(57, 8, 4);\r\n\tL.ground(62, 80, 2); L.row(64, 6, 'BBB'); L.row(68, 7, '?'); L.row(71, 6, 'B?B'); L.coins(69, 9, 3);\r\n\tL.enemy('slime', 66, 3); L.enemy('slime', 72, 3); L.enemy('slime', 76, 3); L.decor(79, 3, 'k'); L.set(79, 3, 'K');\r\n\tL.water(80, 85); L.row(81, 5, 'BBB'); L.arc(80, 6, 5, 2);\r\n\tL.ground(85, 100, 2); L.fill(90, 93, 3, 3, 'X'); L.fill(91, 93, 4, 4, 'X'); L.set(92, 5, 'X'); L.coins(90, 7, 3);\r\n\tL.enemy('slime', 87, 3); L.enemy('frog', 96, 3); L.decor(98, 3, 'c');\r\n\tL.ground(100, 106, 5); L.ground(106, 112, 3); L.ground(112, 118, 5); L.coins(101, 7, 5); L.coins(113, 7, 5); L.set(109, 4, 'P'); L.coins(108, 10, 3);\r\n\tL.enemy('slime', 108, 4); L.enemy('bat', 110, 8, { range: 4 });\r\n\tL.water(118, 123); L.row(119, 6, 'CCC'); L.coins(119, 8, 3);\r\n\tL.ground(123, 150, 2); L.row(126, 6, '?B?'); L.set(127, 6, 'M'); L.row(131, 8, 'BBBBB'); L.coins(131, 10, 5);\r\n\tL.enemy('slime', 128, 3); L.enemy('slime', 133, 3); L.enemy('frog', 138, 3); L.enemy('bat', 142, 7, { range: 5 }); L.enemy('slime', 146, 3); L.decor(148, 3, 'p'); L.decor(124, 3, 'k');\r\n\tL.set(139, 3, '^'); L.set(140, 3, '^'); L.set(141, 3, '^');\r\n\tL.ground(150, 180, 2); L.fill(152, 154, 3, 3, 'X'); L.fill(154, 156, 3, 4, 'X'); L.fill(156, 158, 3, 5, 'X'); L.fill(158, 160, 3, 6, 'X'); L.coins(153, 5, 3);\r\n\tL.enemy('slime', 162, 3); L.enemy('slime', 165, 3); L.flag(170, 3); L.decor(168, 3, 'a');\r\n\treturn L;\r\n};\r\n\r\n// ---- level two: the canyon\r\nconst level2 = () => {\r\n\tconst L = mkLevel(200, 17, { name: 'SUNSET CANYON', theme: 1, music: 'level2', spawn: [2, 3.2], goal: 190 });\r\n\tL.ground(0, 24, 2, 'S'); L.decor(5, 3, 'c'); L.decor(8, 3, 'a'); L.coins(10, 4, 5); L.row(13, 6, '?B?'); L.set(14, 6, 'M');\r\n\tL.enemy('spiker', 18, 3);\r\n\tL.ground(24, 30, 4, 'S'); L.ground(30, 36, 6, 'S'); L.coins(31, 8, 4);\r\n\tL.ground(36, 40, 3, 'S'); L.set(37, 4, '^'); L.set(38, 4, '^'); L.enemy('bat', 42, 8, { range: 4 });\r\n\tL.ground(44, 62, 2, 'S'); L.coins(46, 4, 3); L.enemy('slime', 48, 3); L.enemy('spiker', 54, 3); L.enemy('frog', 58, 3); L.decor(60, 3, 'c');\r\n\tL.row(48, 6, 'BBBB'); L.row(52, 7, '?'); L.coins(48, 8, 4);\r\n\tL.ground(66, 70, 5, 'S'); L.ground(74, 78, 7, 'S'); L.ground(82, 86, 5, 'S'); L.arc(70, 8, 4, 2); L.arc(78, 10, 4, 2); L.decor(67, 6, 'k'); L.set(67, 6, 'K');\r\n\tL.enemy('bat', 72, 10, { range: 3 }); L.enemy('bat', 80, 9, { range: 3 });\r\n\tL.ground(88, 112, 2, 'S'); L.row(92, 7, 'B?B'); L.coins(92, 9, 3);\r\n\tfor (let x = 96; x < 104; x += 2) L.set(x, 3, '^');\r\n\tL.set(100, 3, ' '); L.row(98, 6, 'CCCC'); L.coins(98, 8, 4);\r\n\tL.enemy('spiker', 91, 3); L.enemy('frog', 107, 3); L.enemy('slime', 109, 3); L.decor(110, 3, 'p');\r\n\tL.ground(116, 122, 3, 'S'); L.set(119, 4, 'P'); L.coins(118, 9, 3);\r\n\tL.ground(122, 134, 8, 'S'); L.fill(124, 134, 3, 7, ' '); L.ground(124, 126, 3, 'S');\r\n\tL.ground(126, 150, 2, 'S'); L.row(130, 6, '?M?'); L.row(134, 9, 'BBBBB'); L.coins(134, 11, 5);\r\n\tL.enemy('spiker', 133, 3); L.enemy('spiker', 138, 3); L.enemy('frog', 142, 3); L.enemy('bat', 144, 8, { range: 5 }); L.decor(147, 3, 'c'); L.decor(129, 3, 'k'); L.set(129, 3, 'K');\r\n\tL.set(140, 3, '^'); L.set(141, 3, '^');\r\n\tL.ground(154, 158, 4, 'S'); L.ground(162, 166, 6, 'S'); L.ground(170, 174, 4, 'S'); L.arc(158, 7, 4, 2); L.arc(166, 9, 4, 2);\r\n\tL.enemy('bat', 160, 9, { range: 3 }); L.enemy('bat', 168, 9, { range: 3 });\r\n\tL.ground(176, 200, 2, 'S'); L.row(180, 6, 'B?BMB'); L.coins(181, 8, 4); L.enemy('spiker', 183, 3); L.enemy('slime', 186, 3);\r\n\tL.flag(190, 3); L.decor(188, 3, 'a');\r\n\treturn L;\r\n};\r\n\r\n// ---- level three: the frozen heights. Taller, with clouds to climb and ice underfoot.\r\nconst level3 = () => {\r\n\tconst L = mkLevel(210, 24, { name: 'FROZEN HEIGHTS', theme: 0, music: 'level3', spawn: [2, 3.2], goal: 200, snow: true });\r\n\tL.ground(0, 22, 2, 'N'); L.decor(6, 3, 'p'); L.decor(9, 3, 'a'); L.coins(12, 4, 4); L.row(16, 6, '?B?'); L.enemy('slime', 19, 3);\r\n\tL.ground(22, 28, 4, 'N'); L.ground(28, 34, 6, 'N'); L.ground(34, 40, 8, 'N'); L.coins(35, 10, 4); L.decor(37, 9, 'p');\r\n\tL.row(42, 8, 'CCC'); L.row(47, 10, 'CCC'); L.row(52, 12, 'CCC'); L.row(57, 10, 'CCC'); L.coins(43, 10, 2); L.coins(48, 12, 2); L.coins(53, 14, 2); L.coins(58, 12, 2);\r\n\tL.enemy('bat', 50, 9, { range: 4 }); L.enemy('bat', 55, 13, { range: 4 });\r\n\tL.ground(62, 80, 8, 'N'); L.fill(62, 80, 3, 7, ' '); L.ground(62, 66, 5, 'N');\r\n\tL.ground(66, 90, 4, 'N'); L.row(68, 8, 'B?B'); L.row(72, 8, 'M'); L.coins(70, 10, 5);\r\n\tL.enemy('thwomp', 76, 9); L.enemy('slime', 82, 5); L.enemy('spiker', 86, 5); L.decor(88, 5, 'k'); L.set(88, 5, 'K');\r\n\tL.water(90, 96, 1); L.row(91, 6, 'CCCC'); L.coins(91, 8, 4);\r\n\tL.ground(96, 110, 3, 'N'); L.enemy('mine', 100, 6); L.enemy('mine', 104, 8); L.enemy('slime', 107, 4); L.row(98, 7, '?B?'); L.coins(99, 9, 3);\r\n\tL.ground(110, 116, 6, 'N'); L.ground(116, 122, 9, 'N'); L.ground(122, 128, 12, 'N'); L.coins(117, 11, 4); L.coins(123, 14, 4);\r\n\tL.set(119, 10, 'P'); L.enemy('bat', 126, 15, { range: 3 });\r\n\tL.row(130, 12, 'CCCC'); L.row(136, 11, 'CCCC'); L.row(142, 10, 'CCCC'); L.row(148, 9, 'CCCC'); L.arc(130, 14, 5, 1.5); L.arc(148, 11, 4, 1.5);\r\n\tL.enemy('bat', 134, 14, { range: 4 }); L.enemy('bat', 144, 12, { range: 4 }); L.enemy('mine', 139, 9);\r\n\tL.ground(154, 176, 4, 'N'); L.enemy('thwomp', 160, 9); L.enemy('thwomp', 167, 9); L.enemy('spiker', 172, 5); L.row(158, 8, '?B?'); L.set(159, 8, 'M'); L.decor(156, 5, 'k'); L.set(156, 5, 'K');\r\n\tL.set(163, 5, '^'); L.set(164, 5, '^');\r\n\tL.ground(176, 182, 2, 'N'); L.water(182, 188, 1); L.row(183, 5, 'CCCC'); L.coins(183, 7, 4);\r\n\tL.ground(188, 210, 2, 'N'); L.enemy('slime', 192, 3); L.enemy('slime', 195, 3); L.enemy('spiker', 197, 3);\r\n\tL.flag(200, 3); L.decor(198, 3, 'a');\r\n\treturn L;\r\n};\r\n\r\n// ---- the keep: a room, a ceiling and a boss\r\nconst levelBoss = () => {\r\n\tconst L = mkLevel(44, 17, { name: 'ROBOT KEEP', theme: 2, music: 'boss', spawn: [5, 3.2], boss: true, goal: -1 });\r\n\tL.ground(0, 44, 2, 'N');\r\n\tL.fill(0, 2, 3, 16, 'N'); L.fill(42, 44, 3, 16, 'N'); L.fill(0, 44, 15, 16, 'N');\r\n\tL.row(8, 6, 'CCCC'); L.row(32, 6, 'CCCC'); L.row(19, 9, 'CCCCCC');\r\n\tL.set(14, 3, 'P'); L.set(29, 3, 'P');\r\n\tL.enemy('boss', 34, 3);\r\n\treturn L;\r\n};\r\n\r\n// ---- the map the player walks between levels (a level of its own, with no danger in it)\r\nconst OVER = {\r\n\tw: 34, h: 17,\r\n\tnodes: [{ x: 5.5, y: 4, label: 1 }, { x: 13, y: 6, label: 2 }, { x: 21, y: 5, label: 3 }, { x: 26, y: 7, label: 4 }],\r\n\ttops: [[0, 11, 4], [11, 15, 6], [15, 24, 5], [24, 28, 7], [28, 34, 6]]\r\n};\r\nconst overworld = () => {\r\n\tconst L = mkLevel(OVER.w, OVER.h, { name: 'WORLD', theme: 0, music: 'overworld', spawn: [5.5, 5.5] });\r\n\tfor (const [a, b, t] of OVER.tops) L.ground(a, b, t - 1);\r\n\tL.decor(2, 4, 'p'); L.decor(8, 4, 'c'); L.decor(10, 4, 'f'); L.decor(12, 6, 's'); L.decor(14, 6, 'm'); L.decor(17, 5, 'p'); L.decor(19, 5, 'c'); L.decor(23, 5, 's'); L.decor(26, 7, 'p'); L.decor(30, 6, 'c'); L.decor(32, 6, 'p'); L.decor(3, 4, 's');\r\n\treturn L;\r\n};\r\nconst LEVELS = [level1, level2, level3, levelBoss];\r\nconst NAMES = ['MEADOW RUN', 'SUNSET CANYON', 'FROZEN HEIGHTS', 'ROBOT KEEP'];\r\n\r\n// ---- the creatures: size of the body, in tiles, and how it is drawn\r\nconst KINDS = {\r\n\tslime: { w: 0.7, h: 0.6, frames: [18, 19], dead: 20, speed: 1.5, stomp: true },\r\n\tspiker: { w: 0.7, h: 0.8, frames: [15, 16], dead: 17, speed: 1.1, stomp: false },\r\n\tfrog: { w: 0.6, h: 0.75, frames: [13, 14], dead: 14, speed: 3.2, stomp: true },\r\n\tbat: { w: 0.7, h: 0.5, frames: [24, 25, 26, 25], dead: 25, speed: 2.0, stomp: true },\r\n\tthwomp: { w: 1.1, h: 1.1, frames: [11, 12], dead: 12, speed: 0, stomp: false },\r\n\tmine: { w: 0.8, h: 0.8, frames: [8], dead: 8, speed: 0, stomp: false },\r\n\tboss: { w: 2.4, h: 2.2, frames: [21, 22, 23], dead: 23, speed: 2.4, stomp: true, scale: 2.2 }\r\n};\r\n\r\n// which tile of the tile sheet draws the letter at (x, y), and how far back or forward it sits; null for what is drawn some other way (coins, the flag)\r\nconst tileOf = (get, w, h, x, y) => {\r\n\tconst c = get(x, y);\r\n\tif (c === ' ' || c === '$' || c === 'F') return null;\r\n\tconst T = (xx, yy) => (yy < 0) || ((xx < 0 || xx >= w) && yy < h) || isTerrain(get(xx, yy));\r\n\tif (isTerrain(c)) {\r\n\t\tconst u = T(x, y + 1), d = T(x, y - 1), l = T(x - 1, y), r = T(x + 1, y);\r\n\t\tconst col = (!l && !r) ? 0 : !l ? 1 : !r ? 3 : 2;\r\n\t\treturn { idx: u ? (d ? 120 : 140) + col : TOPS[c][d ? 1 : 0] + col, z: 0 };\r\n\t}\r\n\tif (c === 'C') return { idx: cloudTile(get(x - 1, y) === 'C', get(x + 1, y) === 'C'), z: 0 };\r\n\tif (DECOR[c]) return { idx: DECOR[c], z: -0.3 };\r\n\tif (PLAIN[c] != null) return { idx: PLAIN[c], z: (c === '^' || c === 'w' || c === 'W') ? 0.05 : c === '|' ? -0.1 : 0 };\r\n\treturn null;\r\n};\r\n",
+					"content": "// What the game is made of: the pictures (three sheets of equal squares), how terrain picks its tiles, and the levels.\r\n// Units are tiles: one tile (18 pixels of the sheet) is one unit of the world, x to the right and y up.\r\n\r\nconst SHEETS = {\r\n\tt: { file: 'assets/content/resources/sprites/tiles.png', w: 360, h: 162, p: 18, cols: 20 },\r\n\tc: { file: 'assets/content/resources/sprites/characters.png', w: 216, h: 72, p: 24, cols: 9 },\r\n\tb: { file: 'assets/content/resources/sprites/backgrounds.png', w: 192, h: 72, p: 24, cols: 8 }\r\n};\r\n// [u, v, width, height] of square i of a sheet, with the edges taken in by a fifth of a pixel so that nearest-neighbour sampling never reaches the next square\r\nconst regionOf = (sheet, i) => {\r\n\tconst S = SHEETS[sheet], col = i % S.cols, row = Math.floor(i / S.cols), e = 0.2;\r\n\treturn [+((col * S.p + e) / S.w).toFixed(5), +(1 - ((row + 1) * S.p - e) / S.h).toFixed(5), +((S.p - 2 * e) / S.w).toFixed(5), +((S.p - 2 * e) / S.h).toFixed(5)];\r\n};\r\nconst CELL = 24 / 18;   // a character's square, in tiles\r\n\r\n// ---- terrain: three kinds of top (grass, sand, snow) over one kind of earth. A tile is chosen by what is around it.\r\nconst TOPS = { G: [0, 20], S: [40, 60], N: [80, 100] };   // [a thin slab, the top of something tall], each four wide: single, left, middle, right\r\nconst isTerrain = c => c === 'G' || c === 'S' || c === 'N';\r\nconst SOLID = 'GSNB?MUXPh';        // what stops a body from every side\r\nconst HURTS = '^';                   // what hurts to touch\r\nconst DECOR = { c: 127, p: 126, m: 129, s: 125, f: 105, a: 85, k: 86, t: 124 };     // behind the player, touching nothing\r\nconst PLAIN = { B: 6, '?': 10, M: 10, U: 29, X: 26, '^': 68, w: 33, W: 53, P: 107, '|': 131, K: 86, k: 86 };\r\nconst cloudTile = (l, r) => (!l && !r) ? 156 : !l ? 153 : !r ? 155 : 154;\r\n\r\n// ---- a level is a grid of letters and a list of creatures\r\nconst mkLevel = (w, h, meta) => {\r\n\tconst g = [];\r\n\tfor (let y = 0; y < h; y++) g.push(new Array(w).fill(' '));\r\n\tconst L = { w, h, g, en: [], meta };\r\n\tL.set = (x, y, c) => { if (x >= 0 && x < w && y >= 0 && y < h) g[h - 1 - y][x] = c; };\r\n\tL.get = (x, y) => (x < 0 || x >= w || y < 0 || y >= h) ? ' ' : g[h - 1 - y][x];\r\n\tL.fill = (x0, x1, y0, y1, c) => { for (let y = y0; y <= y1; y++) for (let x = x0; x < x1; x++) L.set(x, y, c); };\r\n\tL.ground = (x0, x1, top, c = 'G') => L.fill(x0, x1, 0, top, c);\r\n\tL.water = (x0, x1, top = 1) => { L.fill(x0, x1, 0, top - 1, 'W'); L.fill(x0, x1, top, top, 'w'); };\r\n\tL.row = (x, y, s) => { for (let i = 0; i < s.length; i++) if (s[i] !== ' ') L.set(x + i, y, s[i]); };\r\n\tL.coins = (x, y, n, dx = 1, dy = 0) => { for (let i = 0; i < n; i++) L.set(x + i * dx, y + i * dy, '$'); };\r\n\tL.arc = (x, y, n, rise = 1.5) => { for (let i = 0; i < n; i++) L.set(x + i, Math.round(y + Math.sin(i / (n - 1) * Math.PI) * rise), '$'); };\r\n\tL.enemy = (t, x, y, o) => L.en.push(Object.assign({ t, x, y }, o || {}));\r\n\tL.flag = (x, y) => { for (let k = 0; k < 7; k++) L.set(x, y + k, k === 6 ? 'F' : '|'); };\r\n\tL.decor = (x, y, c) => L.set(x, y, c);\r\n\treturn L;\r\n};\r\n\r\n// ---- level one: the meadow\r\nconst level1 = () => {\r\n\tconst L = mkLevel(180, 17, { name: 'MEADOW RUN', theme: 0, music: 'level1', spawn: [2, 3.2], goal: 170 });\r\n\tL.ground(0, 32, 2); L.decor(6, 3, 's'); L.decor(9, 3, 'a'); L.decor(20, 3, 'm');\r\n\tL.coins(10, 4, 4); L.row(14, 6, 'B?B?B'); L.set(16, 6, 'M'); L.coins(15, 8, 3);\r\n\tL.enemy('slime', 24, 3);\r\n\tL.water(32, 36); L.arc(32, 4, 4, 2);\r\n\tL.ground(36, 50, 2); L.enemy('slime', 41, 3); L.enemy('slime', 45, 3); L.decor(48, 3, 'p');\r\n\tL.ground(50, 56, 4); L.ground(56, 62, 6); L.coins(57, 8, 4);\r\n\tL.ground(62, 80, 2); L.row(64, 6, 'BBB'); L.row(68, 7, '?'); L.row(71, 6, 'B?B'); L.coins(69, 9, 3);\r\n\tL.enemy('slime', 66, 3); L.enemy('slime', 72, 3); L.enemy('slime', 76, 3); L.decor(79, 3, 'k'); L.set(79, 3, 'K');\r\n\tL.water(80, 85); L.row(81, 5, 'BBB'); L.arc(80, 6, 5, 2);\r\n\tL.ground(85, 100, 2); L.fill(90, 93, 3, 3, 'X'); L.fill(91, 93, 4, 4, 'X'); L.set(92, 5, 'X'); L.coins(90, 7, 3);\r\n\tL.enemy('slime', 87, 3); L.enemy('frog', 96, 3); L.decor(98, 3, 'c');\r\n\tL.ground(100, 106, 5); L.ground(106, 112, 3); L.ground(112, 118, 5); L.coins(101, 7, 5); L.coins(113, 7, 5); L.set(109, 4, 'P'); L.coins(108, 10, 3);\r\n\tL.enemy('slime', 108, 4); L.enemy('bat', 110, 8, { range: 4 });\r\n\tL.water(118, 123); L.row(119, 6, 'CCC'); L.coins(119, 8, 3);\r\n\tL.ground(123, 150, 2); L.row(126, 6, '?B?'); L.set(127, 6, 'M'); L.row(131, 8, 'BBBBB'); L.coins(131, 10, 5);\r\n\tL.enemy('slime', 128, 3); L.enemy('slime', 133, 3); L.enemy('frog', 138, 3); L.enemy('bat', 142, 7, { range: 5 }); L.enemy('slime', 146, 3); L.decor(148, 3, 'p'); L.decor(124, 3, 'k');\r\n\tL.set(139, 3, '^'); L.set(140, 3, '^'); L.set(141, 3, '^');\r\n\tL.ground(150, 180, 2); L.fill(152, 154, 3, 3, 'X'); L.fill(154, 156, 3, 4, 'X'); L.fill(156, 158, 3, 5, 'X'); L.fill(158, 160, 3, 6, 'X'); L.coins(153, 5, 3);\r\n\tL.enemy('slime', 162, 3); L.enemy('slime', 165, 3); L.flag(170, 3); L.decor(168, 3, 'a');\r\n\treturn L;\r\n};\r\n\r\n// ---- level two: the canyon\r\nconst level2 = () => {\r\n\tconst L = mkLevel(200, 17, { name: 'SUNSET CANYON', theme: 1, music: 'level2', spawn: [2, 3.2], goal: 190 });\r\n\tL.ground(0, 24, 2, 'S'); L.decor(5, 3, 'c'); L.decor(8, 3, 'a'); L.coins(10, 4, 5); L.row(13, 6, '?B?'); L.set(14, 6, 'M');\r\n\tL.enemy('spiker', 18, 3);\r\n\tL.ground(24, 30, 4, 'S'); L.ground(30, 36, 6, 'S'); L.coins(31, 8, 4);\r\n\tL.ground(36, 40, 3, 'S'); L.set(37, 4, '^'); L.set(38, 4, '^'); L.enemy('bat', 42, 8, { range: 4 });\r\n\tL.ground(44, 62, 2, 'S'); L.coins(46, 4, 3); L.enemy('slime', 48, 3); L.enemy('spiker', 54, 3); L.enemy('frog', 58, 3); L.decor(60, 3, 'c');\r\n\tL.row(48, 6, 'BBBB'); L.row(52, 7, '?'); L.coins(48, 8, 4);\r\n\tL.ground(66, 70, 5, 'S'); L.ground(74, 78, 7, 'S'); L.ground(82, 86, 5, 'S'); L.arc(70, 8, 4, 2); L.arc(78, 10, 4, 2); L.decor(67, 6, 'k'); L.set(67, 6, 'K');\r\n\tL.enemy('bat', 72, 10, { range: 3 }); L.enemy('bat', 80, 9, { range: 3 });\r\n\tL.ground(88, 112, 2, 'S'); L.row(92, 7, 'B?B'); L.coins(92, 9, 3);\r\n\tfor (let x = 96; x < 104; x += 2) L.set(x, 3, '^');\r\n\tL.set(100, 3, ' '); L.row(98, 6, 'CCCC'); L.coins(98, 8, 4);\r\n\tL.enemy('spiker', 91, 3); L.enemy('frog', 107, 3); L.enemy('slime', 109, 3); L.decor(110, 3, 'p');\r\n\tL.ground(116, 122, 3, 'S'); L.set(119, 4, 'P'); L.coins(118, 9, 3);\r\n\tL.ground(122, 134, 8, 'S'); L.fill(124, 134, 3, 7, ' '); L.ground(124, 126, 3, 'S');\r\n\tL.ground(126, 150, 2, 'S'); L.row(130, 6, '?M?'); L.row(134, 9, 'BBBBB'); L.coins(134, 11, 5);\r\n\tL.enemy('spiker', 133, 3); L.enemy('spiker', 138, 3); L.enemy('frog', 142, 3); L.enemy('bat', 144, 8, { range: 5 }); L.decor(147, 3, 'c'); L.decor(129, 3, 'k'); L.set(129, 3, 'K');\r\n\tL.set(140, 3, '^'); L.set(141, 3, '^');\r\n\tL.ground(154, 158, 4, 'S'); L.ground(162, 166, 6, 'S'); L.ground(170, 174, 4, 'S'); L.arc(158, 7, 4, 2); L.arc(166, 9, 4, 2);\r\n\tL.enemy('bat', 160, 9, { range: 3 }); L.enemy('bat', 168, 9, { range: 3 });\r\n\tL.ground(176, 200, 2, 'S'); L.row(180, 6, 'B?BMB'); L.coins(181, 8, 4); L.enemy('spiker', 183, 3); L.enemy('slime', 186, 3);\r\n\tL.flag(190, 3); L.decor(188, 3, 'a');\r\n\treturn L;\r\n};\r\n\r\n// ---- level three: the frozen heights. Taller, with clouds to climb and ice underfoot.\r\nconst level3 = () => {\r\n\tconst L = mkLevel(210, 24, { name: 'FROZEN HEIGHTS', theme: 0, music: 'level3', spawn: [2, 3.2], goal: 200, snow: true });\r\n\tL.ground(0, 22, 2, 'N'); L.decor(6, 3, 'p'); L.decor(9, 3, 'a'); L.coins(12, 4, 4); L.row(16, 6, '?B?'); L.enemy('slime', 19, 3);\r\n\tL.ground(22, 28, 4, 'N'); L.ground(28, 34, 6, 'N'); L.ground(34, 40, 8, 'N'); L.coins(35, 10, 4); L.decor(37, 9, 'p');\r\n\tL.row(42, 8, 'CCC'); L.row(47, 10, 'CCC'); L.row(52, 12, 'CCC'); L.row(57, 10, 'CCC'); L.coins(43, 10, 2); L.coins(48, 12, 2); L.coins(53, 14, 2); L.coins(58, 12, 2);\r\n\tL.enemy('bat', 50, 9, { range: 4 }); L.enemy('bat', 55, 13, { range: 4 });\r\n\tL.ground(62, 80, 8, 'N'); L.fill(62, 80, 3, 7, ' '); L.ground(62, 66, 5, 'N');\r\n\tL.ground(66, 90, 4, 'N'); L.row(68, 8, 'B?B'); L.row(72, 8, 'M'); L.coins(70, 10, 5);\r\n\tL.enemy('thwomp', 76, 9); L.enemy('slime', 82, 5); L.enemy('spiker', 86, 5); L.decor(88, 5, 'k'); L.set(88, 5, 'K');\r\n\tL.water(90, 96, 1); L.row(91, 6, 'CCCC'); L.coins(91, 8, 4);\r\n\tL.ground(96, 110, 3, 'N'); L.enemy('mine', 100, 6); L.enemy('mine', 104, 8); L.enemy('slime', 107, 4); L.row(98, 7, '?B?'); L.coins(99, 9, 3);\r\n\tL.ground(110, 116, 6, 'N'); L.ground(116, 122, 9, 'N'); L.ground(122, 128, 12, 'N'); L.coins(117, 11, 4); L.coins(123, 14, 4);\r\n\tL.set(119, 10, 'P'); L.enemy('bat', 126, 15, { range: 3 });\r\n\tL.row(130, 12, 'CCCC'); L.row(136, 11, 'CCCC'); L.row(142, 10, 'CCCC'); L.row(148, 9, 'CCCC'); L.arc(130, 14, 5, 1.5); L.arc(148, 11, 4, 1.5);\r\n\tL.enemy('bat', 134, 14, { range: 4 }); L.enemy('bat', 144, 12, { range: 4 }); L.enemy('mine', 139, 9);\r\n\tL.ground(154, 176, 4, 'N'); L.enemy('thwomp', 160, 9); L.enemy('thwomp', 167, 9); L.enemy('spiker', 172, 5); L.row(158, 8, '?B?'); L.set(159, 8, 'M'); L.decor(156, 5, 'k'); L.set(156, 5, 'K');\r\n\tL.set(163, 5, '^'); L.set(164, 5, '^');\r\n\tL.ground(176, 182, 2, 'N'); L.water(182, 188, 1); L.row(183, 5, 'CCCC'); L.coins(183, 7, 4);\r\n\tL.ground(188, 210, 2, 'N'); L.enemy('slime', 192, 3); L.enemy('slime', 195, 3); L.enemy('spiker', 197, 3);\r\n\tL.flag(200, 3); L.decor(198, 3, 'a');\r\n\treturn L;\r\n};\r\n\r\n// ---- the keep: a room, a ceiling and a boss\r\nconst levelBoss = () => {\r\n\tconst L = mkLevel(44, 17, { name: 'ROBOT KEEP', theme: 2, music: 'boss', spawn: [5, 3.2], boss: true, goal: -1 });\r\n\tL.ground(0, 44, 2, 'N');\r\n\tL.fill(0, 2, 3, 16, 'N'); L.fill(42, 44, 3, 16, 'N'); L.fill(0, 44, 15, 16, 'N');\r\n\tL.row(8, 6, 'CCCC'); L.row(32, 6, 'CCCC'); L.row(19, 9, 'CCCCCC');\r\n\tL.set(14, 3, 'P'); L.set(29, 3, 'P');\r\n\tL.enemy('boss', 34, 3);\r\n\treturn L;\r\n};\r\n\r\n// ---- the map the player walks between levels (a level of its own, with no danger in it)\r\nconst OVER = {\r\n\tw: 34, h: 17,\r\n\tnodes: [{ x: 5.5, y: 4, label: 1 }, { x: 13, y: 6, label: 2 }, { x: 21, y: 5, label: 3 }, { x: 26, y: 7, label: 4 }],\r\n\ttops: [[0, 11, 4], [11, 15, 6], [15, 24, 5], [24, 28, 7], [28, 34, 6]]\r\n};\r\nconst overworld = () => {\r\n\tconst L = mkLevel(OVER.w, OVER.h, { name: 'WORLD', theme: 0, music: 'overworld', spawn: [5.5, 5.5] });\r\n\tfor (const [a, b, t] of OVER.tops) L.ground(a, b, t - 1);\r\n\tL.decor(2, 4, 'p'); L.decor(8, 4, 'c'); L.decor(10, 4, 'f'); L.decor(12, 6, 's'); L.decor(14, 6, 'm'); L.decor(17, 5, 'p'); L.decor(19, 5, 'c'); L.decor(23, 5, 's'); L.decor(26, 7, 'p'); L.decor(30, 6, 'c'); L.decor(32, 6, 'p'); L.decor(3, 4, 's');\r\n\treturn L;\r\n};\r\nconst LEVELS = [level1, level2, level3, levelBoss];\r\nconst NAMES = ['MEADOW RUN', 'SUNSET CANYON', 'FROZEN HEIGHTS', 'ROBOT KEEP'];\r\n\r\n// ---- the creatures: size of the body, in tiles, and how it is drawn\r\nconst KINDS = {\r\n\tslime: { w: 0.7, h: 0.6, frames: [18, 19], dead: 20, speed: 1.5, stomp: true },\r\n\tspiker: { w: 0.7, h: 0.8, frames: [15, 16], dead: 17, speed: 1.1, stomp: false },\r\n\tfrog: { w: 0.6, h: 0.75, frames: [13, 14], dead: 14, speed: 3.2, stomp: true },\r\n\tbat: { w: 0.7, h: 0.5, frames: [24, 25, 26, 25], dead: 25, speed: 2.0, stomp: true },\r\n\tthwomp: { w: 1.1, h: 1.1, frames: [11, 12], dead: 12, speed: 0, stomp: false },\r\n\tmine: { w: 0.8, h: 0.8, frames: [8], dead: 8, speed: 0, stomp: false },\r\n\tboss: { w: 2.4, h: 2.2, frames: [21, 22, 23], dead: 23, speed: 2.4, stomp: true, scale: 2.2 }\r\n};\r\n\r\n// which tile of the tile sheet draws the letter at (x, y), and how far back or forward it sits; null for what is drawn some other way (coins, the flag)\r\nconst tileOf = (get, w, h, x, y) => {\r\n\tconst c = get(x, y);\r\n\tif (c === ' ' || c === '$' || c === 'F') return null;\r\n\tconst T = (xx, yy) => (yy < 0) || ((xx < 0 || xx >= w) && yy < h) || isTerrain(get(xx, yy));\r\n\tif (isTerrain(c)) {\r\n\t\tconst u = T(x, y + 1), d = T(x, y - 1), l = T(x - 1, y), r = T(x + 1, y);\r\n\t\tconst col = (!l && !r) ? 0 : !l ? 1 : !r ? 3 : 2;\r\n\t\treturn { idx: u ? (d ? 120 : 140) + col : TOPS[c][d ? 1 : 0] + col, z: 0 };\r\n\t}\r\n\tif (c === 'C') return { idx: cloudTile(get(x - 1, y) === 'C', get(x + 1, y) === 'C'), z: 0 };\r\n\tif (DECOR[c]) return { idx: DECOR[c], z: -0.3 };\r\n\tif (PLAIN[c] != null) return { idx: PLAIN[c], z: (c === '^' || c === 'w' || c === 'W') ? 0.05 : c === '|' ? -0.1 : 0 };\r\n\treturn null;\r\n};\r\n",
 					"properties": {
 						"tags": [
 							"script",
