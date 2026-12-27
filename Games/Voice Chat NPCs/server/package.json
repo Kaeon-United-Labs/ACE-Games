@@ -1,0 +1,10 @@
+{
+	"name": "ace-voice-demo-tools",
+	"private": true,
+	"type": "module",
+	"description": "Local services for the Voice demo: a text-to-speech server (Kokoro) that answers /v1/audio/speech.",
+	"dependencies": {
+		"kokoro-js": "^1.2.1",
+		"@huggingface/transformers": "^3.8.1"
+	}
+}

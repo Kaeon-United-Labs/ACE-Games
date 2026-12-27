@@ -1,0 +1,1321 @@
+{
+	"packages": {
+		"world": {
+			"properties": {
+				"meta": {
+					"data": {}
+				}
+			},
+			"utilities": {
+				"settings": {
+					"properties": {
+						"tags": [
+							"world",
+							"telos-ace"
+						],
+						"data": {
+							"gravity": null,
+							"ambient": [
+								0.3,
+								0.3,
+								0.34
+							],
+							"fog": {
+								"color": [
+									0,
+									0,
+									0
+								],
+								"density": 0.0032
+							},
+							"step": 0.016666666666666666,
+							"requires": [
+								"audio"
+							],
+							"post": {
+								"exposure": 1,
+								"contrast": 1,
+								"tonemap": "aces",
+								"vignette": 0.12
+							},
+							"boot": {
+								"title": "Voice",
+								"shaders": false,
+								"loading": {
+									"title": "VOICE",
+									"status": "Making the plain",
+									"percent": true,
+									"ready": "Almost there.",
+									"done": "Ready. Allow the microphone, and speak.",
+									"start": "Start",
+									"background": "#000000",
+									"color": "#e8e8ee",
+									"muted": "#8a8a96",
+									"track": "#1a1a22",
+									"bar": "linear-gradient(90deg, #5a5a6a, #e8e8f0)",
+									"minimum": 1,
+									"timeout": 60
+								}
+							}
+						}
+					}
+				}
+			}
+		},
+		"sun": {
+			"properties": {
+				"meta": {
+					"data": {
+						"rotation": [
+							-0.95,
+							0.5,
+							0
+						]
+					}
+				}
+			},
+			"utilities": {
+				"light": {
+					"properties": {
+						"tags": [
+							"light",
+							"telos-ace"
+						],
+						"data": {
+							"type": "directional",
+							"color": [
+								1,
+								0.97,
+								0.9
+							],
+							"intensity": 2.2,
+							"shadow": {
+								"resolution": 2048,
+								"bias": 0.0004,
+								"near": 1,
+								"far": 90
+							}
+						}
+					}
+				}
+			}
+		},
+		"fill": {
+			"properties": {
+				"meta": {
+					"data": {}
+				}
+			},
+			"utilities": {
+				"light": {
+					"properties": {
+						"tags": [
+							"light",
+							"telos-ace"
+						],
+						"data": {
+							"type": "ambient",
+							"color": [
+								0.6,
+								0.65,
+								0.8
+							],
+							"ground": [
+								0.12,
+								0.12,
+								0.14
+							],
+							"intensity": 0.5
+						}
+					}
+				}
+			}
+		},
+		"plain": {
+			"properties": {
+				"meta": {
+					"data": {
+						"position": [
+							0,
+							-0.1,
+							0
+						]
+					},
+					"tags": [
+						"ground"
+					]
+				}
+			},
+			"utilities": {
+				"mesh": {
+					"properties": {
+						"tags": [
+							"mesh",
+							"telos-ace"
+						],
+						"data": {
+							"shape": "box",
+							"size": [
+								1000,
+								0.2,
+								1000
+							],
+							"shadow": {
+								"cast": false,
+								"receive": true
+							}
+						}
+					}
+				},
+				"floor": {
+					"properties": {
+						"tags": [
+							"material",
+							"telos-ace"
+						],
+						"data": {
+							"color": [
+								0.82,
+								0.83,
+								0.86,
+								1
+							],
+							"metallic": 0,
+							"roughness": 0.95,
+							"tiling": [
+								166.66666666666666,
+								166.66666666666666
+							],
+							"maps": {
+								"base": "assets/content/resources/textures/wall_diff.jpg",
+								"normal": "assets/content/resources/textures/wall_nor.jpg"
+							}
+						}
+					}
+				}
+			}
+		},
+		"player": {
+			"properties": {
+				"meta": {
+					"data": {
+						"position": [
+							0,
+							0,
+							6
+						],
+						"rotation": [
+							0,
+							0,
+							0
+						],
+						"yaw": 0,
+						"pitch": 0,
+						"eye": 1.7,
+						"radius": 0.45,
+						"speed": 0,
+						"moving": 0
+					},
+					"tags": [
+						"player"
+					]
+				}
+			},
+			"packages": {
+				"head": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									1.7,
+									0
+								]
+							}
+						}
+					},
+					"utilities": {
+						"camera": {
+							"properties": {
+								"tags": [
+									"camera",
+									"telos-ace"
+								],
+								"data": {
+									"projection": "perspective",
+									"fov": 1.15,
+									"near": 0.1,
+									"far": 2000,
+									"control": "none"
+								}
+							}
+						}
+					}
+				}
+			}
+		},
+		"ears": {
+			"properties": {
+				"meta": {
+					"data": {}
+				}
+			},
+			"utilities": {
+				"listen": {
+					"properties": {
+						"tags": [
+							"listen",
+							"telos-ace"
+						],
+						"data": {
+							"lang": "en",
+							"interim": false,
+							"mute": true
+						}
+					}
+				}
+			}
+		},
+		"services": {
+			"properties": {
+				"meta": {
+					"data": {
+						"chat": "http://localhost:11434/api/chat",
+						"model": "qwen3:8b",
+						"keep": "30m",
+						"ctx": 2048,
+						"speech": "http://localhost:8880/v1/audio/speech",
+						"speechModel": "kokoro",
+						"hear": 16,
+						"call": 45,
+						"earshot": 70
+					}
+				}
+			},
+			"utilities": {
+				"warm": {
+					"properties": {
+						"tags": [
+							"http",
+							"telos-ace"
+						],
+						"data": {
+							"url": "http://localhost:11434/api/generate",
+							"method": "POST",
+							"headers": {
+								"Content-Type": "application/json"
+							},
+							"body": "{\"model\":\"qwen3:8b\",\"prompt\":\"\",\"keep_alive\":\"30m\",\"options\":{\"num_ctx\":2048}}",
+							"timeout": 120
+						}
+					}
+				}
+			}
+		},
+		"conversation": {
+			"properties": {
+				"meta": {
+					"data": {
+						"heardRev": 0,
+						"heard": "",
+						"heardAt": -1000000000,
+						"ignored": 0,
+						"partner": "",
+						"until": 0,
+						"muteUntil": 0,
+						"said": [],
+						"log": [],
+						"notice": "",
+						"noticeUntil": 0,
+						"unheard": 0
+					}
+				}
+			}
+		},
+		"people": {
+			"properties": {
+				"meta": {
+					"data": {}
+				}
+			},
+			"packages": {
+				"maren": {
+					"properties": {
+						"meta": {
+							"data": {
+								"ref": "maren",
+								"name": "Maren",
+								"persona": "a dry-witted cartographer who maps places with no landmarks, and finds that funny",
+								"voice": "af_nicole",
+								"pace": 1.1,
+								"wander": 24,
+								"position": [
+									-9,
+									0,
+									-17
+								],
+								"rotation": [
+									0,
+									-2.769,
+									0
+								],
+								"home": [
+									-9,
+									0,
+									-17
+								],
+								"mv": "idle",
+								"mvT": 3,
+								"goal": [
+									-9,
+									-17
+								],
+								"clip": "Idle_Loop",
+								"phase": "idle",
+								"turn": 0,
+								"reply": "",
+								"chunks": [],
+								"vsent": 0,
+								"vgot": 0,
+								"serial": 0,
+								"playing": "",
+								"playingSince": 0,
+								"speaking": false,
+								"history": []
+							},
+							"tags": [
+								"person"
+							]
+						}
+					},
+					"utilities": {
+						"chat": {
+							"properties": {
+								"tags": [
+									"http",
+									"telos-ace"
+								],
+								"data": {
+									"method": "POST",
+									"headers": {
+										"Content-Type": "application/json"
+									},
+									"timeout": 60
+								}
+							}
+						},
+						"voice": {
+							"properties": {
+								"tags": [
+									"http",
+									"telos-ace"
+								],
+								"data": {
+									"method": "POST",
+									"headers": {
+										"Content-Type": "application/json"
+									},
+									"responseEncoding": "base64",
+									"timeout": 60
+								}
+							}
+						}
+					},
+					"packages": {
+						"model": {
+							"properties": {
+								"meta": {
+									"data": {
+										"position": [
+											0,
+											0,
+											0
+										],
+										"rotation": [
+											0,
+											3.141592653589793,
+											0
+										]
+									}
+								}
+							},
+							"utilities": {
+								"mesh": {
+									"source": [
+										"assets/content/resources/characters/Maren.glb"
+									],
+									"properties": {
+										"tags": [
+											"mesh",
+											"telos-ace"
+										],
+										"data": {
+											"shadow": {
+												"cast": true,
+												"receive": false
+											}
+										}
+									}
+								},
+								"anim": {
+									"properties": {
+										"tags": [
+											"animation",
+											"telos-ace"
+										],
+										"data": {
+											"clip": "Idle_Loop",
+											"loop": true,
+											"autoplay": true,
+											"blend": 0.3,
+											"look": {
+												"bone": "head",
+												"neck": "neck",
+												"range": 16,
+												"yaw": 0.95,
+												"pitch": 0.4,
+												"speed": 4,
+												"clips": [
+													"Idle"
+												]
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				},
+				"hale": {
+					"properties": {
+						"meta": {
+							"data": {
+								"ref": "hale",
+								"name": "Hale",
+								"persona": "a gruff retired night watchman, kind underneath, who counts his steps out of habit",
+								"voice": "am_michael",
+								"pace": 1.25,
+								"wander": 32,
+								"position": [
+									15,
+									0,
+									-27
+								],
+								"rotation": [
+									0,
+									2.715,
+									0
+								],
+								"home": [
+									15,
+									0,
+									-27
+								],
+								"mv": "idle",
+								"mvT": 2,
+								"goal": [
+									15,
+									-27
+								],
+								"clip": "Idle_Loop",
+								"phase": "idle",
+								"turn": 0,
+								"reply": "",
+								"chunks": [],
+								"vsent": 0,
+								"vgot": 0,
+								"serial": 0,
+								"playing": "",
+								"playingSince": 0,
+								"speaking": false,
+								"history": []
+							},
+							"tags": [
+								"person"
+							]
+						}
+					},
+					"utilities": {
+						"chat": {
+							"properties": {
+								"tags": [
+									"http",
+									"telos-ace"
+								],
+								"data": {
+									"method": "POST",
+									"headers": {
+										"Content-Type": "application/json"
+									},
+									"timeout": 60
+								}
+							}
+						},
+						"voice": {
+							"properties": {
+								"tags": [
+									"http",
+									"telos-ace"
+								],
+								"data": {
+									"method": "POST",
+									"headers": {
+										"Content-Type": "application/json"
+									},
+									"responseEncoding": "base64",
+									"timeout": 60
+								}
+							}
+						}
+					},
+					"packages": {
+						"model": {
+							"properties": {
+								"meta": {
+									"data": {
+										"position": [
+											0,
+											0,
+											0
+										],
+										"rotation": [
+											0,
+											3.141592653589793,
+											0
+										]
+									}
+								}
+							},
+							"utilities": {
+								"mesh": {
+									"source": [
+										"assets/content/resources/characters/Hale.glb"
+									],
+									"properties": {
+										"tags": [
+											"mesh",
+											"telos-ace"
+										],
+										"data": {
+											"shadow": {
+												"cast": true,
+												"receive": false
+											}
+										}
+									}
+								},
+								"anim": {
+									"properties": {
+										"tags": [
+											"animation",
+											"telos-ace"
+										],
+										"data": {
+											"clip": "Idle_Loop",
+											"loop": true,
+											"autoplay": true,
+											"blend": 0.3,
+											"look": {
+												"bone": "head",
+												"neck": "neck",
+												"range": 16,
+												"yaw": 0.95,
+												"pitch": 0.4,
+												"speed": 4,
+												"clips": [
+													"Idle"
+												]
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				},
+				"wren": {
+					"properties": {
+						"meta": {
+							"data": {
+								"ref": "wren",
+								"name": "Wren",
+								"persona": "a former pilot who misses the sky badly and describes everything as if from above",
+								"voice": "af_bella",
+								"pace": 1,
+								"wander": 26,
+								"position": [
+									-31,
+									0,
+									-42
+								],
+								"rotation": [
+									0,
+									-2.568,
+									0
+								],
+								"home": [
+									-31,
+									0,
+									-42
+								],
+								"mv": "idle",
+								"mvT": 2,
+								"goal": [
+									-31,
+									-42
+								],
+								"clip": "Idle_Loop",
+								"phase": "idle",
+								"turn": 0,
+								"reply": "",
+								"chunks": [],
+								"vsent": 0,
+								"vgot": 0,
+								"serial": 0,
+								"playing": "",
+								"playingSince": 0,
+								"speaking": false,
+								"history": []
+							},
+							"tags": [
+								"person"
+							]
+						}
+					},
+					"utilities": {
+						"chat": {
+							"properties": {
+								"tags": [
+									"http",
+									"telos-ace"
+								],
+								"data": {
+									"method": "POST",
+									"headers": {
+										"Content-Type": "application/json"
+									},
+									"timeout": 60
+								}
+							}
+						},
+						"voice": {
+							"properties": {
+								"tags": [
+									"http",
+									"telos-ace"
+								],
+								"data": {
+									"method": "POST",
+									"headers": {
+										"Content-Type": "application/json"
+									},
+									"responseEncoding": "base64",
+									"timeout": 60
+								}
+							}
+						}
+					},
+					"packages": {
+						"model": {
+							"properties": {
+								"meta": {
+									"data": {
+										"position": [
+											0,
+											0,
+											0
+										],
+										"rotation": [
+											0,
+											3.141592653589793,
+											0
+										]
+									}
+								}
+							},
+							"utilities": {
+								"mesh": {
+									"source": [
+										"assets/content/resources/characters/Wren.glb"
+									],
+									"properties": {
+										"tags": [
+											"mesh",
+											"telos-ace"
+										],
+										"data": {
+											"shadow": {
+												"cast": true,
+												"receive": false
+											}
+										}
+									}
+								},
+								"anim": {
+									"properties": {
+										"tags": [
+											"animation",
+											"telos-ace"
+										],
+										"data": {
+											"clip": "Idle_Loop",
+											"loop": true,
+											"autoplay": true,
+											"blend": 0.3,
+											"look": {
+												"bone": "head",
+												"neck": "neck",
+												"range": 16,
+												"yaw": 0.95,
+												"pitch": 0.4,
+												"speed": 4,
+												"clips": [
+													"Idle"
+												]
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				},
+				"ione": {
+					"properties": {
+						"meta": {
+							"data": {
+								"ref": "ione",
+								"name": "Ione",
+								"persona": "a gentle botanist who misses plants, and talks to the ground as if it might answer",
+								"voice": "bf_emma",
+								"pace": 0.9,
+								"wander": 20,
+								"position": [
+									36,
+									0,
+									-11
+								],
+								"rotation": [
+									0,
+									2.012,
+									0
+								],
+								"home": [
+									36,
+									0,
+									-11
+								],
+								"mv": "idle",
+								"mvT": 2,
+								"goal": [
+									36,
+									-11
+								],
+								"clip": "Idle_Loop",
+								"phase": "idle",
+								"turn": 0,
+								"reply": "",
+								"chunks": [],
+								"vsent": 0,
+								"vgot": 0,
+								"serial": 0,
+								"playing": "",
+								"playingSince": 0,
+								"speaking": false,
+								"history": []
+							},
+							"tags": [
+								"person"
+							]
+						}
+					},
+					"utilities": {
+						"chat": {
+							"properties": {
+								"tags": [
+									"http",
+									"telos-ace"
+								],
+								"data": {
+									"method": "POST",
+									"headers": {
+										"Content-Type": "application/json"
+									},
+									"timeout": 60
+								}
+							}
+						},
+						"voice": {
+							"properties": {
+								"tags": [
+									"http",
+									"telos-ace"
+								],
+								"data": {
+									"method": "POST",
+									"headers": {
+										"Content-Type": "application/json"
+									},
+									"responseEncoding": "base64",
+									"timeout": 60
+								}
+							}
+						}
+					},
+					"packages": {
+						"model": {
+							"properties": {
+								"meta": {
+									"data": {
+										"position": [
+											0,
+											0,
+											0
+										],
+										"rotation": [
+											0,
+											3.141592653589793,
+											0
+										]
+									}
+								}
+							},
+							"utilities": {
+								"mesh": {
+									"source": [
+										"assets/content/resources/characters/Ione.glb"
+									],
+									"properties": {
+										"tags": [
+											"mesh",
+											"telos-ace"
+										],
+										"data": {
+											"shadow": {
+												"cast": true,
+												"receive": false
+											}
+										}
+									}
+								},
+								"anim": {
+									"properties": {
+										"tags": [
+											"animation",
+											"telos-ace"
+										],
+										"data": {
+											"clip": "Idle_Loop",
+											"loop": true,
+											"autoplay": true,
+											"blend": 0.3,
+											"look": {
+												"bone": "head",
+												"neck": "neck",
+												"range": 16,
+												"yaw": 0.95,
+												"pitch": 0.4,
+												"speed": 4,
+												"clips": [
+													"Idle"
+												]
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				},
+				"elan": {
+					"properties": {
+						"meta": {
+							"data": {
+								"ref": "elan",
+								"name": "Elan",
+								"persona": "a cheerful, endlessly curious drifter who asks the visitor a question back whenever he can",
+								"voice": "bm_george",
+								"pace": 1.15,
+								"wander": 36,
+								"position": [
+									-25,
+									0,
+									12
+								],
+								"rotation": [
+									0,
+									-1.335,
+									0
+								],
+								"home": [
+									-25,
+									0,
+									12
+								],
+								"mv": "idle",
+								"mvT": 2,
+								"goal": [
+									-25,
+									12
+								],
+								"clip": "Idle_Loop",
+								"phase": "idle",
+								"turn": 0,
+								"reply": "",
+								"chunks": [],
+								"vsent": 0,
+								"vgot": 0,
+								"serial": 0,
+								"playing": "",
+								"playingSince": 0,
+								"speaking": false,
+								"history": []
+							},
+							"tags": [
+								"person"
+							]
+						}
+					},
+					"utilities": {
+						"chat": {
+							"properties": {
+								"tags": [
+									"http",
+									"telos-ace"
+								],
+								"data": {
+									"method": "POST",
+									"headers": {
+										"Content-Type": "application/json"
+									},
+									"timeout": 60
+								}
+							}
+						},
+						"voice": {
+							"properties": {
+								"tags": [
+									"http",
+									"telos-ace"
+								],
+								"data": {
+									"method": "POST",
+									"headers": {
+										"Content-Type": "application/json"
+									},
+									"responseEncoding": "base64",
+									"timeout": 60
+								}
+							}
+						}
+					},
+					"packages": {
+						"model": {
+							"properties": {
+								"meta": {
+									"data": {
+										"position": [
+											0,
+											0,
+											0
+										],
+										"rotation": [
+											0,
+											3.141592653589793,
+											0
+										]
+									}
+								}
+							},
+							"utilities": {
+								"mesh": {
+									"source": [
+										"assets/content/resources/characters/Elan.glb"
+									],
+									"properties": {
+										"tags": [
+											"mesh",
+											"telos-ace"
+										],
+										"data": {
+											"shadow": {
+												"cast": true,
+												"receive": false
+											}
+										}
+									}
+								},
+								"anim": {
+									"properties": {
+										"tags": [
+											"animation",
+											"telos-ace"
+										],
+										"data": {
+											"clip": "Idle_Loop",
+											"loop": true,
+											"autoplay": true,
+											"blend": 0.3,
+											"look": {
+												"bone": "head",
+												"neck": "neck",
+												"range": 16,
+												"yaw": 0.95,
+												"pitch": 0.4,
+												"speed": 4,
+												"clips": [
+													"Idle"
+												]
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		},
+		"hud": {
+			"properties": {
+				"meta": {
+					"data": {
+						"space": "camera",
+						"position": [
+							0,
+							0,
+							-10
+						],
+						"scale": [
+							10,
+							10,
+							10
+						]
+					}
+				}
+			},
+			"packages": {
+				"mic": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									-0.84,
+									0.455,
+									0
+								]
+							}
+						}
+					},
+					"utilities": {
+						"text": {
+							"content": "",
+							"properties": {
+								"tags": [
+									"text",
+									"telos-ace"
+								],
+								"data": {
+									"size": 0.03,
+									"resolution": 96,
+									"order": 30,
+									"align": "left",
+									"anchor": "left",
+									"width": 2,
+									"color": [
+										0.88,
+										0.92,
+										1,
+										0.95
+									]
+								}
+							}
+						}
+					}
+				},
+				"heard": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									-0.84,
+									0.41,
+									0
+								]
+							}
+						}
+					},
+					"utilities": {
+						"text": {
+							"content": "",
+							"properties": {
+								"tags": [
+									"text",
+									"telos-ace"
+								],
+								"data": {
+									"size": 0.024,
+									"resolution": 96,
+									"order": 30,
+									"align": "left",
+									"anchor": "left",
+									"width": 2,
+									"color": [
+										0.75,
+										0.8,
+										0.95,
+										0.8
+									]
+								}
+							}
+						}
+					}
+				},
+				"help": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									-0.47,
+									0
+								]
+							}
+						}
+					},
+					"utilities": {
+						"text": {
+							"content": "",
+							"properties": {
+								"tags": [
+									"text",
+									"telos-ace"
+								],
+								"data": {
+									"size": 0.028,
+									"resolution": 96,
+									"order": 30,
+									"width": 2,
+									"color": [
+										0.9,
+										0.93,
+										1,
+										0.85
+									]
+								}
+							}
+						}
+					}
+				}
+			}
+		},
+		"logic": {
+			"properties": {
+				"meta": {
+					"data": {}
+				}
+			},
+			"utilities": {
+				"lib": {
+					"content": "const LAYOUT = {\"size\":1000,\"edge\":492,\"spawn\":[0,0,6],\"services\":{\"chat\":\"http://localhost:11434/api/chat\",\"model\":\"qwen3:8b\",\"keep\":\"30m\",\"ctx\":2048,\"speech\":\"http://localhost:8880/v1/audio/speech\",\"speechModel\":\"kokoro\",\"hear\":16,\"call\":45,\"earshot\":70},\"people\":[{\"key\":\"maren\",\"name\":\"Maren\"},{\"key\":\"hale\",\"name\":\"Hale\"},{\"key\":\"wren\",\"name\":\"Wren\"},{\"key\":\"ione\",\"name\":\"Ione\"},{\"key\":\"elan\",\"name\":\"Elan\"}]};\n// The helper script: its code is put before that of every script of the frame (ACE Liberty 2.4.6). Each script takes the document as a structure (input: \"object\", 2.4.5):\n// `state` is the document, to be read and never written; what a script decides it returns as a patch built up by `put`, `comp`, `spawn` and `drop`, which the engine applies before the next runs.\n// LAYOUT (where things are, and where the services are) is put here by tools/build.mjs, from the same numbers that placed them.\nconst S = typeof state === 'string' ? JSON.parse(state) : state;\nconst E = S.packages.engine;\nconst T = E.utilities.time.properties.state;\nconst DT = Math.min(Math.max(T.delta, 0.001), 0.05);\nconst NOW = T.elapsed;\nconst patch = {};\nconst node = path => {\n\tlet n = patch;\n\tfor (const k of path.split('.')) { n.packages = n.packages || {}; n = n.packages[k] = n.packages[k] || {}; }\n\treturn n;\n};\n// data of an entity (what is written is merged into what is there)\nconst put = (path, data) => {\n\tconst n = node(path);\n\tn.properties = n.properties || {}; n.properties.meta = n.properties.meta || {};\n\tn.properties.meta.data = Object.assign(n.properties.meta.data || {}, data);\n};\n// data (and content) of one of an entity's components\nconst comp = (path, name, data, content) => {\n\tconst n = node(path);\n\tn.utilities = n.utilities || {};\n\tconst u = n.utilities[name] = n.utilities[name] || {};\n\tif (data) { u.properties = u.properties || {}; u.properties.data = Object.assign(u.properties.data || {}, data); }\n\tif (content !== undefined) u.content = content;\n};\n// an entity that is not there is made (a merge patch with the whole of it), and one that is there no more is a null (2.4.2)\nconst spawn = (path, entity) => { const at = path.split('.'), last = at.pop(), n = at.length ? node(at.join('.')) : patch; n.packages = n.packages || {}; n.packages[last] = entity; };\nconst drop = path => spawn(path, null);\nconst get = path => {\n\tlet n = S;\n\tfor (const k of path.split('.')) { n = n.packages && n.packages[k]; if (!n) return null; }\n\treturn n;\n};\nconst dat = path => { const n = get(path); return n && n.properties && n.properties.meta ? n.properties.meta.data || {} : {}; };\nconst util = (path, name) => { const n = get(path); return n && n.utilities ? n.utilities[name] : null; };\nconst cd = (path, name) => { const u = util(path, name); return u && u.properties ? u.properties.data || {} : {}; };\nconst cs = (path, name) => { const u = util(path, name); return u && u.properties ? u.properties.state || {} : {}; };\nconst done = () => Object.keys(patch).length ? patch : undefined;\n\n// the keyboard and the pointer (controllers appear when a device does, and `pressed` is for one tick only)\nconst PADS = (E.packages.controllers && E.packages.controllers.utilities) || {};\nconst KB = PADS['keyboard-0'] ? PADS['keyboard-0'].properties.state : { digital: [], pressed: [], released: [] };\nconst PT = PADS['pointer-0'] ? PADS['pointer-0'].properties.state : { digital: [], pressed: [], analog: {} };\nconst down = c => KB.digital.indexOf(c) >= 0;\n\nconst clamp = (x, a, b) => Math.min(b, Math.max(a, x));\nconst wrap = a => { while (a > Math.PI) a -= Math.PI * 2; while (a < -Math.PI) a += Math.PI * 2; return a; };\nconst hash = x => { const s = Math.sin(x * 127.1 + 311.7) * 43758.5453; return s - Math.floor(s); };\nconst r3 = v => Math.round(v * 1000) / 1000;\n\nconst ME = dat('player');\nconst SV = dat('services');\nconst C = dat('conversation');\nconst KEYS = Object.keys((get('people') || { packages: {} }).packages || {});\n",
+					"properties": {
+						"tags": [
+							"script",
+							"telos-ace"
+						],
+						"data": {
+							"language": "js",
+							"helper": true,
+							"order": -1
+						}
+					}
+				},
+				"cursor": {
+					"content": "// The mouse is taken for looking round (the pointer is locked) once the game has begun: not before, for the pointer is the player's for the Start button on the cover, and a pointer that is locked when the\n// button is pressed never releases it. `display.state.gesture` is when the player has first acted; the cover takes a moment to go, and the browser lets the lock be asked for for a few seconds after a click.\nconst D = E.utilities.display.properties, GESTURE_SEEN = !!(D.state && D.state.gesture === true);\nif (GESTURE_SEEN && !C.begun) put('conversation', { begun: NOW });\nif (GESTURE_SEEN && C.begun && NOW > C.begun + 1.8 && D.data.cursor !== 'locked')\n\treturn { packages: { engine: { utilities: { display: { properties: { data: { cursor: 'locked' } } } } } } };\nreturn done();",
+					"properties": {
+						"tags": [
+							"script",
+							"telos-ace"
+						],
+						"data": {
+							"language": "js",
+							"mode": "blunt",
+							"output": "patch",
+							"input": "object",
+							"order": 0,
+							"phase": "update"
+						}
+					}
+				},
+				"player": {
+					"content": "// On foot, in the first person: the mouse turns and tilts the head, W A S D walk (the arrows too), Shift runs. There is no flying and no jump, and the plain has an edge, a long way off, that is not crossed.\n// The people are not walked through: one who is in the way is walked round.\nconst d = ME;\nlet yaw = d.yaw || 0, pitch = d.pitch || 0;\n\nif (PT && PT.analog) {\n\tyaw -= (PT.analog.dx || 0) * 3.2;\n\tpitch = clamp(pitch + (PT.analog.dy || 0) * 3.2, -1.3, 1.3);\n}\nif (down('ArrowLeft')) yaw += 1.8 * DT;\nif (down('ArrowRight')) yaw -= 1.8 * DT;\n\nconst ahead = (down('KeyW') || down('ArrowUp') ? 1 : 0) - (down('KeyS') || down('ArrowDown') ? 1 : 0);\nconst aside = (down('KeyD') ? 1 : 0) - (down('KeyA') ? 1 : 0);\nconst fx = -Math.sin(yaw), fz = -Math.cos(yaw), rx = Math.cos(yaw), rz = -Math.sin(yaw);\nlet ax = fx * ahead + rx * aside, az = fz * ahead + rz * aside;\nconst push = Math.hypot(ax, az);\nif (push > 1e-6) { ax /= push; az /= push; }\nconst rate = down('ShiftLeft') || down('ShiftRight') ? 8.5 : 4.4;\nlet px = d.position[0] + ax * rate * Math.min(1, push) * DT, pz = d.position[2] + az * rate * Math.min(1, push) * DT;\n\n// round the people (a body of about half a metre across, as the player's)\nfor (const key of KEYS) {\n\tconst q = dat('people.' + key).position;\n\tif (!q) continue;\n\tconst dx = px - q[0], dz = pz - q[2], gap = Math.hypot(dx, dz), least = (d.radius || 0.45) + 0.45;\n\tif (gap < least && gap > 1e-4) { px = q[0] + dx / gap * least; pz = q[2] + dz / gap * least; }\n}\nconst edge = LAYOUT.edge;\npx = clamp(px, -edge, edge); pz = clamp(pz, -edge, edge);\n\nconst moved = Math.hypot(px - d.position[0], pz - d.position[2]);\nput('player', { position: [r3(px), 0, r3(pz)], rotation: [0, r3(yaw), 0], yaw: r3(yaw), pitch: r3(pitch), moving: push > 0.01 ? 1 : 0, speed: r3(DT > 0 ? moved / DT : 0) });\nput('player.head', { position: [0, d.eye || 1.7, 0], rotation: [r3(pitch), 0, 0] });\nreturn done();",
+					"properties": {
+						"tags": [
+							"script",
+							"telos-ace"
+						],
+						"data": {
+							"language": "js",
+							"mode": "blunt",
+							"output": "patch",
+							"input": "object",
+							"order": 1,
+							"phase": "update"
+						}
+					}
+				},
+				"people": {
+					"content": "// The people. Each one stands for a while, then strolls to somewhere near where they began, and stands again; one who is being spoken to (talk.js says who) stops, comes round to face the player, on the feet,\n// and stays so until the talk has been over for a few seconds; one who is speaking moves their hands (the clip), as they do in Ace Origins.\n// Nothing here stops the game for anyone: the player walks on, and whoever is spoken to goes on talking to them as they leave (and loses them, past the reach of a voice).\nconst around = a => [-Math.sin(a), 0, -Math.cos(a)];       // the way a person faces when their yaw is a\nconst P = ME.position || [0, 0, 0];\nconst engaged = key => C.partner === key && NOW < (C.until || 0);\n\nfor (const key of KEYS) {\n\tconst path = 'people.' + key, t = dat(path);\n\tif (!t.position) continue;\n\tlet pos = t.position.slice(), yaw = t.rotation[1], mv = t.mv || 'idle', mvT = (t.mvT || 0) - DT, goal = (t.goal || [t.home[0], t.home[2]]).slice();\n\tlet moved = false, turning = false;\n\tconst seed = (key.length * 13.7 + (t.home[0] % 97)) * 0.37;\n\tconst to = [P[0] - pos[0], 0, P[2] - pos[2]], near = Math.hypot(to[0], to[2]);\n\tconst spoken = engaged(key);\n\n\tif (spoken) {\n\t\t// talking: still, and turned to the player (on the feet: a person who comes round walks round)\n\t\tconst want = Math.atan2(-to[0], -to[2]), off = wrap(want - yaw);\n\t\tif (Math.abs(off) > 0.02) { yaw += clamp(off, -2.8 * DT, 2.8 * DT); moved = true; turning = Math.abs(off) > 0.12; }\n\t\tmv = 'idle'; if (mvT < 1) mvT = 1;\n\t} else {\n\t\tif (mv === 'idle') {\n\t\t\tif (mvT <= 0) {\n\t\t\t\tconst a = hash(NOW * 1.7 + seed) * Math.PI * 2, r = t.wander * (0.35 + 0.65 * hash(NOW * 2.9 + seed * 5));\n\t\t\t\tgoal = [clamp(t.home[0] + Math.cos(a) * r, -LAYOUT.edge, LAYOUT.edge), clamp(t.home[2] + Math.sin(a) * r, -LAYOUT.edge, LAYOUT.edge)];\n\t\t\t\tmv = 'walk'; mvT = 60;\n\t\t\t} else if (near < 7) {\n\t\t\t\t// someone near who is not being spoken to: look at them (a little), as a person does\n\t\t\t\tconst want = Math.atan2(-to[0], -to[2]), off = wrap(want - yaw);\n\t\t\t\tif (Math.abs(off) > 0.05) { yaw += clamp(off, -1.6 * DT, 1.6 * DT); moved = true; turning = Math.abs(off) > 0.12; }\n\t\t\t}\n\t\t}\n\t\tif (mv === 'walk') {\n\t\t\tconst dx = goal[0] - pos[0], dz = goal[1] - pos[2], d = Math.hypot(dx, dz) || 1;\n\t\t\tif (d < 0.6 || mvT <= 0) { mv = 'idle'; mvT = 2.5 + hash(NOW + seed) * 7; }\n\t\t\telse if (near < 1.6 && ((to[0] * dx + to[2] * dz) > 0)) { mv = 'idle'; mvT = 1.5; }       // never into the player\n\t\t\telse {\n\t\t\t\tconst want = Math.atan2(-dx, -dz), off = wrap(want - yaw);\n\t\t\t\tyaw += clamp(off, -4.0 * DT, 4.0 * DT);\n\t\t\t\tif (Math.abs(off) < 0.6) { pos[0] += -Math.sin(yaw) * t.pace * DT; pos[2] += -Math.cos(yaw) * t.pace * DT; }\n\t\t\t\tmoved = true;\n\t\t\t}\n\t\t}\n\t}\n\n\t// not through each other\n\tfor (const other of KEYS) {\n\t\tif (other === key) continue;\n\t\tconst q = dat('people.' + other).position; if (!q) continue;\n\t\tconst dx = pos[0] - q[0], dz = pos[2] - q[2], gap = Math.hypot(dx, dz);\n\t\tif (gap < 0.9 && gap > 1e-4) { pos[0] += dx / gap * (0.9 - gap) * 0.5; pos[2] += dz / gap * (0.9 - gap) * 0.5; moved = true; }\n\t}\n\n\tconst o = {};\n\tif (moved) { o.position = [r3(pos[0]), 0, r3(pos[2])]; o.rotation = [0, r3(yaw), 0]; }\n\tif (mv !== t.mv) o.mv = mv;\n\tif (Math.abs(mvT - (t.mvT || 0)) > 0.0005) o.mvT = r3(mvT);\n\tif (goal[0] !== t.goal[0] || goal[1] !== t.goal[1]) o.goal = [r3(goal[0]), r3(goal[1])];\n\n\t// how they move: the clip that suits it\n\tconst want = t.speaking && !turning ? 'Idle_Talking_Loop' : (mv === 'walk' || turning) ? 'Walk_Loop' : 'Idle_Loop';\n\tif ((t.clip || 'Idle_Loop') !== want) { comp(path + '.model', 'anim', { clip: want, loop: true }); o.clip = want; }\n\tif (Object.keys(o).length) put(path, o);\n}\nreturn done();",
+					"properties": {
+						"tags": [
+							"script",
+							"telos-ace"
+						],
+						"data": {
+							"language": "js",
+							"mode": "blunt",
+							"output": "patch",
+							"input": "object",
+							"order": 2,
+							"phase": "update"
+						}
+					}
+				},
+				"talk": {
+					"content": "// The talk. Nothing here stops the game and nothing is shown in a box: what the player says is heard (`listen`, 2.3.34), put in the document (`conversation`), given to whoever is meant to hear it, and answered\n// by that person, aloud, from where they stand, while the player goes on walking.\n//\n//   heard      `ears.listen` changes its `revision` for each thing the player says; what it was is written in `conversation` (and in its log), unless it is only what the people themselves have just said\n//   addressed  the one called by name, if within reach of a call; else the one who is nearest within reach of a voice, those in front of the player (and the one who was talked to last) counting as nearer\n//   thinking   that person asks Ollama (`chat`, an http request) with who they are and what has been said between them and the player\n//   voicing    what they answer is cut into sentences, each is made into sound by the speech service (`voice`, another http request), one ahead of the one that is being heard\n//   speaking   each sound is an `audio` made at their mouth (spatial: it comes from where they are) and taken away when it is over\n//\n// WHAT KEEPS THE PEOPLE FROM BEING HEARD AS THE PLAYER (the microphone hears the speakers):\n//   1. the ears are muted while anyone is voicing, or speaking, and for a moment after (the `mute` of `listen`, which also throws away what was half heard)\n//   2. a thing heard that is nearly all of the words of what was just said (25 seconds) is not the player's, and is thrown away (`conversation.ignored` counts them)\n//   3. the ears are muted until the player has acted (the page may not let the sound or the microphone begin before)\nconst L = cs('ears', 'listen');\nconst GESTURE = ((E.utilities.display || {}).properties || {}).state ? E.utilities.display.properties.state.gesture === true : true;\nconst eyes = ME.position || [0, 0, 0];\nconst flat = (a, b) => Math.hypot(a[0] - b[0], a[2] - b[2]);\nconst words = s => String(s).toLowerCase().replace(/[^a-z0-9' ]+/g, ' ').split(/\\s+/).filter(Boolean);\nconst cg = {};       // what changes of `conversation`\nlet log = (C.log || []).slice(), said = (C.said || []).filter(s => NOW - s.at < 25), logged = false, saidChanged = (C.said || []).length !== said.length;\nconst note = text => { cg.notice = text; cg.noticeUntil = NOW + 5; };\nconst logLine = (who, text) => { log.push({ who, text, at: r3(NOW) }); if (log.length > 40) log = log.slice(-40); logged = true; };\nconst asked = {};    // the people who were asked something this frame (what they are doing is decided from what was written, which is not yet what is)\n\n// ---- what the people say: tidied (a model writes lists, stars and thoughts in tags), and cut into sentences that are spoken one after the other\nconst clean = text => String(text || '').replace(/<think>[\\s\\S]*?<\\/think>/g, ' ').replace(/[*_#`>]+/g, '').replace(/\\s*\\n+\\s*/g, ' ').replace(/^[\"' ]+|[\"' ]+$/g, '').replace(/\\s+/g, ' ').trim().slice(0, 320);\nconst sentences = text => {\n\tconst parts = (text.match(/[^.!?…]+[.!?…]*\\s*/g) || [text]).map(p => p.trim()).filter(Boolean), out = [];\n\tfor (const p of parts) {\n\t\tif (out.length && (out[out.length - 1].length < 28)) out[out.length - 1] += ' ' + p;      // a short one goes with the next (\"Ah. Yes.\")\n\t\telse out.push(p);\n\t}\n\treturn out.slice(0, 4);\n};\n\n// ---- heard\nif (L.revision != null && L.revision !== C.heardRev) {\n\tcg.heardRev = L.revision;\n\tconst text = String(L.transcript || '').trim(), w = words(text);\n\tconst recent = new Set(); said.forEach(s => s.words.forEach(x => recent.add(x)));\n\tconst overlap = w.length ? w.filter(x => recent.has(x)).length / w.length : 1;\n\tconst justNow = said.some(s => NOW - s.at < 4);\n\tif (w.length === 0) { /* nothing */ }\n\telse if ((w.length >= 2 && overlap >= 0.75) || (w.length === 1 && justNow && recent.has(w[0]))) { cg.ignored = (C.ignored || 0) + 1; }\n\telse {\n\t\tcg.heard = text; cg.heardAt = NOW; logLine('You', text);\n\t\tconst lower = ' ' + w.join(' ') + ' ';\n\t\tlet pick = null, best = 1e9;\n\t\tfor (const key of KEYS) {\n\t\t\tconst t = dat('people.' + key); if (!t.position) continue;\n\t\t\tconst d = flat(t.position, eyes), named = lower.indexOf(' ' + String(t.name).toLowerCase() + ' ') >= 0;\n\t\t\tif (named && d <= SV.call) { pick = key; best = -1e9; break; }\n\t\t\tif (d > SV.hear) continue;\n\t\t\tconst ang = Math.abs(wrap(Math.atan2(-(t.position[0] - eyes[0]), -(t.position[2] - eyes[2])) - (ME.yaw || 0)));\n\t\t\tconst score = d + ang * 6 - (C.partner === key && NOW < (C.until || 0) + 20 ? 5 : 0);\n\t\t\tif (score < best) { best = score; pick = key; }\n\t\t}\n\t\tif (!pick) { cg.unheard = (C.unheard || 0) + 1; note('No one is near enough to hear.'); }\n\t\telse {\n\t\t\t// they are asked: what they are told they are, and everything said between them and the player (the last twelve lines)\n\t\t\tconst key = pick, path = 'people.' + key, t = dat(path), turn = (t.turn || 0) + 1;\n\t\t\tconst history = (t.history || []).concat([{ role: 'user', content: text }]).slice(-12);\n\t\t\tconst others = LAYOUT.people.filter(p => p.key !== key).map(p => p.name).join(', ');\n\t\t\tconst system = 'You are ' + t.name + ', ' + t.persona + '. You are one of a few people who wander a vast, flat plain with no sky and no end that you have found, in a black void; the others are ' + others +\n\t\t\t\t'. A visitor walks among you and speaks to you, and you can hear them. Answer as you would say it aloud: one or two short sentences, at most 25 words, plain words, no lists, no emojis, no stage directions, never describe your own voice. ' +\n\t\t\t\t'If you did not catch what they said, say so and ask. Stay yourself.';\n\t\t\tconst body = JSON.stringify({ model: SV.model, stream: false, think: false, keep_alive: SV.keep, options: { temperature: 0.85, num_predict: 90, num_ctx: SV.ctx }, messages: [{ role: 'system', content: system }].concat(history) });\n\t\t\t// whatever they were saying is let go (a new thing was said), and a sound that was on its way is not heard\n\t\t\tif (t.playing) drop(path + '.' + t.playing);\n\t\t\tput(path, { phase: 'thinking', turn, history, chunks: [], reply: '', playing: '', speaking: false, vgot: t.vsent || 0, askedAt: NOW });\n\t\t\tcomp(path, 'chat', { url: SV.chat, body, revision: turn });\n\t\t\tcg.partner = key; cg.until = NOW + 14;\n\t\t\tasked[key] = true;\n\t\t}\n\t}\n}\n\n// ---- each of the people: an answer that has come, a sound that has come, a sound that is over\nlet anyoneVoicing = false;\nfor (const key of KEYS) {\n\tconst path = 'people.' + key, t = dat(path), o = {};\n\tif (asked[key] || !t.position) continue;\n\tconst ch = cs(path, 'chat'), vs = cs(path, 'voice');\n\tlet phase = t.phase || 'idle', chunks = (t.chunks || []).slice(), playing = t.playing || '', vsent = t.vsent || 0, vgot = t.vgot || 0;\n\n\tif (phase === 'thinking' && ch.revision === t.turn) {\n\t\tif (ch.status === 'complete') {\n\t\t\tlet reply = '';\n\t\t\tif (ch.response.status === 200) { try { reply = clean(JSON.parse(ch.response.body).message.content); } catch (e) { reply = ''; } }\n\t\t\telse note('Ollama answered ' + ch.response.status + (ch.response.status === 404 ? ': is ' + SV.model + ' installed?' : ''));\n\t\t\tif (reply === '' && ch.response.status === 200) reply = 'Hm? Say that again?';\n\t\t\tif (reply === '') { phase = 'idle'; o.phase = phase; }\n\t\t\telse {\n\t\t\t\tchunks = sentences(reply); phase = 'voicing';\n\t\t\t\to.phase = phase; o.reply = reply; o.chunks = chunks;\n\t\t\t\to.history = (t.history || []).concat([{ role: 'assistant', content: reply }]).slice(-12);\n\t\t\t\tlogLine(t.name, reply);\n\t\t\t}\n\t\t} else if (ch.status === 'failed') { note('Ollama cannot be reached (' + ch.error + '): is it running?'); phase = 'idle'; o.phase = phase; }\n\t\telse if (NOW - (t.askedAt || NOW) > 75) { phase = 'idle'; o.phase = phase; }\n\t}\n\n\t// a sound that is over: taken away\n\tif (playing) {\n\t\tconst au = cs(path + '.' + playing, 'sound'), since = NOW - (t.playingSince || NOW), dur = au.duration || 0;\n\t\tconst over = (dur > 0 && since > dur + 0.6) || (au.loaded === true && au.playing === false && since > 2.5) || (!au.loaded && since > 12) || since > 60;\n\t\tif (over) { drop(path + '.' + playing); playing = ''; o.playing = ''; o.speaking = false; cg.muteUntil = NOW + 0.9; }\n\t}\n\n\tif (phase === 'voicing') {\n\t\t// a sound that has come: heard (if nothing of theirs is being heard still: it waits), and the next sentence asked for at once, so that it is made while this one is heard\n\t\tif (vsent > vgot && vs.revision === vsent && (vs.status === 'complete' || vs.status === 'failed') && playing === '') {\n\t\t\tif (vs.status === 'complete' && vs.response.status === 200) {\n\t\t\t\tconst serial = (t.serial || 0) + 1, id = 'v' + serial;\n\t\t\t\tspawn(path + '.' + id, {\n\t\t\t\t\tproperties: { meta: { data: { position: [0, 1.6, 0] } } },\n\t\t\t\t\tutilities: { sound: { source: ['data:audio/wav;base64,' + vs.response.body], properties: { tags: ['audio', 'telos-ace'], data: { spatial: true, autoplay: true, volume: 1, distance: [4, SV.earshot] } } } }\n\t\t\t\t});\n\t\t\t\tplaying = id; o.playing = id; o.serial = serial; o.playingSince = NOW; o.speaking = true;\n\t\t\t\tsaid.push({ at: NOW, words: words(t.vtext || '') }); saidChanged = true;\n\t\t\t} else {\n\t\t\t\tnote(vs.status === 'failed' ? 'The speech service cannot be reached (' + vs.error + '): is it running?' : 'The speech service answered ' + vs.response.status);\n\t\t\t}\n\t\t\tvgot = vsent; o.vgot = vgot;\n\t\t\tif (chunks.length === 0) { vsent = vsent + 1; vgot = vsent; o.vsent = vsent; o.vgot = vgot; comp(path, 'voice', { url: '', body: '', revision: vsent }); }       // (nothing more to ask: what came is let go, it is a large thing)\n\t\t}\n\t\tif (chunks.length > 0 && vsent === vgot) {\n\t\t\tconst text = chunks.shift();\n\t\t\tvsent = vsent + 1; o.vsent = vsent; o.chunks = chunks; o.vtext = text;\n\t\t\tcomp(path, 'voice', { url: SV.speech, body: JSON.stringify({ model: SV.speechModel, input: text, voice: t.voice, response_format: 'wav' }), revision: vsent });\n\t\t}\n\t\tif (chunks.length === 0 && vsent === vgot && playing === '') { phase = 'idle'; o.phase = phase; o.reply = ''; }\n\t}\n\tif (phase === 'voicing' || phase === 'thinking') anyoneVoicing = anyoneVoicing || phase === 'voicing';\n\tif (playing) anyoneVoicing = true;\n\t// the talk goes on while they do\n\tif (C.partner === key && (phase !== 'idle' || playing)) cg.until = NOW + 6;\n\tif (Object.keys(o).length) put(path, o);\n}\n\n// ---- the ears: shut while anyone is speaking, and for a moment after (and until the player has acted)\nconst mute = !GESTURE || anyoneVoicing || NOW < (cg.muteUntil != null ? cg.muteUntil : (C.muteUntil || 0));\nif (cd('ears', 'listen').mute !== mute) comp('ears', 'listen', { mute });\n\nif (logged) cg.log = log;\nif (saidChanged) cg.said = said;\nif (Object.keys(cg).length) put('conversation', cg);\nreturn done();",
+					"properties": {
+						"tags": [
+							"script",
+							"telos-ace"
+						],
+						"data": {
+							"language": "js",
+							"mode": "blunt",
+							"output": "patch",
+							"input": "object",
+							"order": 3,
+							"phase": "update"
+						}
+					}
+				},
+				"hud": {
+					"content": "// The display: not a dialogue box. A line in the corner says what the microphone is doing (and why nothing is heard, when that is so), what was heard shows small for a moment, and a hint at the start.\nconst LS = cs('ears', 'listen'), muted = !!cd('ears', 'listen').mute;\nlet line = '';\nconst who = (phase) => { for (const key of KEYS) { const t = dat('people.' + key); if (phase === 'speaking' ? t.speaking : t.phase === phase) return t.name; } return ''; };\nif (LS.supported === false) line = 'Speech recognition is not available here (Chrome or Edge have it).';\nelse if (LS.error === 'denied') line = 'The microphone is blocked: allow it (the icon by the address), and click here.';\nelse if (LS.error === 'nomicrophone') line = 'There is no microphone to hear you with.';\nelse if (NOW < (C.noticeUntil || 0)) line = C.notice;\nelse if (who('speaking')) line = '\\u25CB ' + who('speaking') + ' is speaking';\nelse if (who('voicing')) line = '\\u25CB ' + who('voicing') + ' is about to speak';\nelse if (who('thinking')) line = '\\u2026 ' + who('thinking') + ' is thinking';\nelse if (LS.listening && !muted) line = '\\u25CF listening';\nelse if (muted) line = '\\u25CB the microphone is off for a moment';\nelse line = '\\u2026 the microphone is starting' + (LS.error === 'network' ? ' (no network for the speech service)' : '');\ncomp('hud.mic', 'text', {}, line);\ncomp('hud.heard', 'text', {}, NOW - (C.heardAt || -1e9) < 4 ? 'heard: ' + C.heard : '');\ncomp('hud.help', 'text', {}, NOW < 30 ? 'WASD walk    mouse look    Shift run    speak to whoever is near, or call them by name' : '');\nreturn done();",
+					"properties": {
+						"tags": [
+							"script",
+							"telos-ace"
+						],
+						"data": {
+							"language": "js",
+							"mode": "blunt",
+							"output": "patch",
+							"input": "object",
+							"order": 4,
+							"phase": "update"
+						}
+					}
+				}
+			}
+		}
+	}
+}
