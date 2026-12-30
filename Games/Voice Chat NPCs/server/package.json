@@ -2,7 +2,8 @@
 	"name": "ace-voice-demo-tools",
 	"private": true,
 	"type": "module",
-	"description": "Local services for the Voice demo: a text-to-speech server (Kokoro) that answers /v1/audio/speech.",
+	"description": "The Voice demo's backend: npm start runs it all (the speech service, Kokoro, that answers /v1/audio/speech, and the chat service for Claude or Ollama).",
+	"scripts": { "start": "node start.mjs" },
 	"dependencies": {
 		"kokoro-js": "^1.2.1",
 		"@huggingface/transformers": "^3.8.1"
