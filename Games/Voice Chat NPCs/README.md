@@ -122,16 +122,3 @@ A variable already set in the environment wins over `.env`. Restart `start.mjs` 
 | The people's minds: `qwen3:8b`, through [Ollama](https://ollama.com) | Alibaba Cloud (Qwen), pulled by the player | Apache 2.0 |
 
 No sound, music or picture is made for this game: what is heard is made by your machine as you play.
-
----
-
-## Building it from source (the ACE repository only: `Demos/Voice`)
-
-What is published is `server`, `game.json` and `assets`. `source/` (the scripts) and `tools/` are not in it; `game.json` is made from them.
-
-    node tools/make-assets.mjs     (once: the people and the floor, copied from Ace Origins)
-    node tools/build.mjs           (writes game.json from tools/build.mjs and source/*.js)
-    node ../../Common/sync.mjs     (puts the Babylon adapter's files and index.html here)
-    node tools/play.mjs            (starts the backend, server/start.mjs, and a page server on :8083; Ollama must be running)
-    node tools/check.mjs           (headless Chrome plays it through, with a stand-in for the browser's speech recognition, against the real backend (start it first: node server/start.mjs) and Ollama: exit 1 if anything is wrong)
-    node tools/tour.mjs            (pictures: Scratch/voice-tour-*.png)
